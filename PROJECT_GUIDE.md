@@ -60,6 +60,9 @@ None of these may be dropped or simplified away.
 **Demo data**
 - [ ] Realistic data for every month of at least two full years
 
+**Team**
+- [ ] A `Team` panel that lists the developers: Enes Zengin, Denizalp Sağlık, Ege Karaer
+
 ## 3. Design Principles
 
 1. **The most frequent task takes the fewest clicks.** Adding an expense comes first.
@@ -134,7 +137,7 @@ Breakpoint: **768px**.
 
 The page never scrolls horizontally.
 
-Menu order: `Dashboard`, `Transactions`, `Budget`, `Reports`, `Data`.
+Menu order: `Dashboard`, `Transactions`, `Budget`, `Reports`, `Data`, `Team`.
 
 ## 8. Panels
 
@@ -219,6 +222,13 @@ Import steps:
 2. If invalid, show `Invalid file` and leave the current data untouched.
 3. If valid, ask: `Replace 240 transactions with 312?` Mention budgets too if they will change.
 4. Replace the data, save, and update the screen.
+
+### Team
+
+- Panel title: `Team`.
+- One card with the three names, one per line: Enes Zengin, Denizalp Sağlık, Ege Karaer.
+- Names only. No photos, roles, links or extra text.
+- The names never change, so they are written directly in `index.html`. No JavaScript file is needed for this panel.
 
 ## 9. Transaction Form
 
