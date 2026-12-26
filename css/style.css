@@ -1,0 +1,958 @@
+/* style.css: colors, layout and animations of the whole app */
+
+:root {
+  --brand: #1F5C43;
+  --brand-dark: #174634;
+  --brand-light: #8FD3AE;
+  --income: #24784A;
+  --expense: #B4472E;
+  --warning: #D9942B;
+  --bg: #F6F8F5;
+  --surface: #FFFFFF;
+  --border: #E3EAE4;
+  --text: #1C2621;
+  --text-muted: #5C6B63;
+
+  --fast: 0.2s;
+  --slow: 0.6s;
+}
+
+/* === BASE & LAYOUT === */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Without this, "display: flex" would show elements that have the hidden attribute */
+[hidden] {
+  display: none !important;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: system-ui, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+
+button,
+input,
+select {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+
+:focus-visible {
+  outline: 3px solid var(--brand-light);
+  outline-offset: 2px;
+}
+
+h1,
+h2 {
+  font-size: 20px;
+  line-height: 1.4;
+}
+
+.app {
+  display: flex;
+  min-height: 100vh;
+}
+
+.menu {
+  position: sticky;
+  top: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  width: 200px;
+  height: 100vh;
+  padding: 32px 16px;
+  background: var(--surface);
+  border-right: 1px solid var(--border);
+}
+
+.more-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.menu button {
+  min-height: 44px;
+  padding: 0 16px;
+  border-radius: 12px;
+  text-align: left;
+  transition: background var(--fast), color var(--fast);
+}
+
+.menu button:hover {
+  background: var(--bg);
+}
+
+.menu button[aria-current],
+.menu button.active {
+  background: var(--brand);
+  color: var(--surface);
+}
+
+.content {
+  flex: 1;
+  min-width: 0;
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 32px;
+}
+
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 44px;
+  margin-bottom: 16px;
+}
+
+.panel {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.card {
+  padding: 24px;
+  border-radius: 16px;
+  background: var(--surface);
+}
+
+.card h2 {
+  margin-bottom: 8px;
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 44px;
+  margin-bottom: 8px;
+}
+
+.card-header h2 {
+  margin-bottom: 0;
+}
+
+.main-number {
+  font-size: 40px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.totals {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 24px;
+  margin-top: 8px;
+}
+
+.muted {
+  color: var(--text-muted);
+  font-size: 14px;
+}
+
+.income {
+  color: var(--income);
+}
+
+.expense {
+  color: var(--expense);
+}
+
+.amount {
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.number {
+  text-align: right;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+.button {
+  min-height: 44px;
+  padding: 0 16px;
+  border: 1px solid transparent;
+  border-radius: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: background var(--fast), border-color var(--fast), transform var(--fast);
+}
+
+.button:active,
+.choice:active {
+  transform: scale(0.96);
+}
+
+.primary {
+  background: var(--brand);
+  color: var(--surface);
+}
+
+.primary:hover {
+  background: var(--brand-dark);
+}
+
+.secondary {
+  background: var(--surface);
+  border-color: var(--border);
+}
+
+.secondary:hover {
+  background: var(--bg);
+}
+
+.danger {
+  background: var(--expense);
+  color: var(--surface);
+}
+
+.text-button {
+  padding: 0 8px;
+  color: var(--brand);
+}
+
+.text-button:hover {
+  background: var(--bg);
+}
+
+.button-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.selector {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.selector span {
+  min-width: 144px;
+  text-align: center;
+  font-weight: 600;
+}
+
+.selector button {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  font-size: 20px;
+  transition: background var(--fast);
+}
+
+.selector button:hover {
+  background: var(--border);
+}
+
+.bar-track {
+  display: block;
+  height: 8px;
+  border-radius: 4px;
+  background: var(--border);
+  overflow: hidden;
+}
+
+.bar-fill {
+  display: block;
+  height: 100%;
+  border-radius: 4px;
+  background: var(--brand);
+  transition: width var(--slow), background var(--slow);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th {
+  color: var(--text-muted);
+  font-size: 14px;
+  text-align: left;
+}
+
+th.number {
+  text-align: right;
+}
+
+th,
+td {
+  padding: 8px;
+  border-bottom: 1px solid var(--border);
+}
+
+.table-card {
+  padding: 16px;
+}
+
+.phone-only {
+  display: none;
+}
+
+/* === FORM & TRANSACTIONS === */
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.field label,
+.label {
+  color: var(--text-muted);
+  font-size: 14px;
+}
+
+.field input,
+.field select {
+  width: 100%;
+  min-height: 44px;
+  padding: 0 12px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--surface);
+  transition: border-color var(--fast);
+}
+
+.invalid input,
+.invalid .choice {
+  border-color: var(--expense);
+}
+
+.error {
+  color: var(--expense);
+  font-size: 14px;
+}
+
+.modal {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 2;
+  display: flex;
+  padding: 16px;
+  overflow-y: auto;
+  opacity: 0;
+  visibility: hidden;
+  /* visibility changes last, so the dialog can fade out before it disappears */
+  transition: opacity var(--fast), visibility 0s var(--fast);
+}
+
+.modal.open {
+  opacity: 1;
+  visibility: visible;
+  transition: opacity var(--fast);
+}
+
+.modal::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  background: var(--text);
+  opacity: 0.5;
+}
+
+.modal-box {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+  max-width: 448px;
+  margin: auto;
+  padding: 24px;
+  border-radius: 16px;
+  background: var(--surface);
+  transform: translateY(24px);
+  transition: transform var(--fast) ease-out;
+}
+
+.modal.open .modal-box {
+  transform: none;
+}
+
+.choice-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.type-grid,
+.choice-grid.income-choices {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.choice {
+  min-height: 44px;
+  padding: 0 4px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  font-size: 14px;
+  transition: background var(--fast), color var(--fast), border-color var(--fast), transform var(--fast);
+}
+
+.choice:hover {
+  background: var(--bg);
+}
+
+.choice[aria-pressed="true"] {
+  background: var(--brand);
+  border-color: var(--brand);
+  color: var(--surface);
+}
+
+.toast {
+  position: fixed;
+  bottom: 32px;
+  left: 50%;
+  z-index: 3;
+  padding: 8px 16px;
+  border-radius: 12px;
+  background: var(--text);
+  color: var(--surface);
+  opacity: 0;
+  transform: translate(-50%, 16px);
+  transition: opacity var(--fast), transform var(--fast);
+  pointer-events: none;
+}
+
+.toast.show {
+  opacity: 1;
+  transform: translate(-50%, 0);
+}
+
+.search-row {
+  display: flex;
+  align-items: flex-end;
+  gap: 8px;
+}
+
+.search-row .field {
+  flex: 1;
+}
+
+.filters {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.transaction-table tr {
+  transition: background var(--fast), opacity var(--fast), transform var(--fast);
+}
+
+.transaction-table tbody tr:hover {
+  background: var(--bg);
+}
+
+.transaction-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.transaction-table .leaving {
+  opacity: 0;
+  transform: translateX(-24px);
+  pointer-events: none;
+}
+
+.cell-date,
+.cell-category,
+.cell-actions {
+  white-space: nowrap;
+}
+
+.cell-description {
+  width: 100%;
+}
+
+.empty-state {
+  padding: 32px 16px;
+  text-align: center;
+}
+
+.empty-state .button {
+  margin-top: 16px;
+}
+
+/* === DASHBOARD & BUDGET === */
+
+.balance {
+  padding: 24px;
+  border-radius: 16px;
+  background: var(--brand);
+  color: var(--surface);
+}
+
+.balance .selector {
+  margin: -8px 0 8px -8px;
+}
+
+.balance .selector button:hover {
+  background: var(--brand-dark);
+}
+
+.balance .bar-track {
+  margin: 16px 0 8px;
+  background: var(--brand-dark);
+}
+
+.balance .bar-fill {
+  background: var(--brand-light);
+}
+
+.bar-track.warning .bar-fill {
+  background: var(--warning);
+}
+
+.bar-track.over .bar-fill {
+  background: var(--expense);
+}
+
+/* The expense color is not readable on green, so the full bar is white here */
+.balance .bar-track.over .bar-fill {
+  background: var(--surface);
+}
+
+.over-label {
+  display: inline-block;
+  padding: 4px 8px;
+  border-radius: 12px;
+  background: var(--surface);
+  color: var(--expense);
+  font-weight: 600;
+}
+
+.push-right {
+  margin-left: auto;
+}
+
+.on-green {
+  border-color: var(--surface);
+}
+
+.on-green:hover {
+  background: var(--brand-dark);
+}
+
+.on-green-primary {
+  background: var(--surface);
+  color: var(--brand);
+}
+
+.on-green-primary:hover {
+  background: var(--border);
+}
+
+.two-columns {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: 16px;
+}
+
+.two-columns .card > h2 {
+  min-height: 44px;
+  line-height: 44px;
+}
+
+.category-row {
+  display: grid;
+  grid-template-columns: 1fr auto 48px;
+  gap: 4px 8px;
+  width: 100%;
+  padding: 8px;
+  border-radius: 12px;
+  text-align: left;
+  transition: background var(--fast);
+}
+
+.category-row .bar-track {
+  grid-column: 1 / -1;
+}
+
+.category-percent {
+  color: var(--text-muted);
+  text-align: right;
+}
+
+.recent-row {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 0 8px;
+  width: 100%;
+  padding: 8px;
+  border-radius: 12px;
+  text-align: left;
+  transition: background var(--fast);
+}
+
+.recent-date {
+  grid-column: 1 / -1;
+}
+
+button.category-row:hover,
+.recent-row:hover {
+  background: var(--bg);
+}
+
+#budgetBar {
+  margin: 16px 0;
+}
+
+.figures {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px 32px;
+}
+
+.figures dt {
+  color: var(--text-muted);
+  font-size: 14px;
+}
+
+#budgetForm {
+  max-width: 320px;
+  margin-top: 16px;
+}
+
+/* === REPORTS & DATA === */
+
+.legend {
+  display: flex;
+  gap: 16px;
+  font-size: 14px;
+}
+
+.chart {
+  display: flex;
+  gap: 4px;
+}
+
+.chart-column {
+  flex: 1;
+  min-width: 0;
+  padding: 8px 0 4px;
+  border-radius: 12px;
+  transition: background var(--fast);
+}
+
+.chart-column:hover,
+.chart-column.highest {
+  background: var(--border);
+}
+
+.chart-column.highest .chart-label {
+  color: var(--expense);
+  font-weight: 700;
+}
+
+.chart-bars {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  gap: 2px;
+  height: 200px;
+}
+
+.chart-bar {
+  width: 35%;
+  max-width: 20px;
+  border-radius: 4px 4px 0 0;
+  transform-origin: bottom;
+  animation: grow-up var(--slow) ease-out;
+}
+
+.income-bar {
+  background: var(--income);
+}
+
+.expense-bar {
+  background: var(--expense);
+}
+
+.chart-label {
+  display: block;
+  margin-top: 4px;
+  color: var(--text-muted);
+  font-size: 14px;
+}
+
+.report-table {
+  white-space: nowrap;
+}
+
+/* Very large amounts scroll inside the card, never the page */
+#reports .table-card {
+  overflow-x: auto;
+}
+
+.report-table td {
+  padding-top: 0;
+  padding-bottom: 0;
+}
+
+.report-table tfoot th,
+.report-table tfoot td {
+  padding-top: 8px;
+  padding-bottom: 8px;
+  border-bottom: none;
+  font-weight: 700;
+}
+
+.report-table .text-button {
+  padding: 0;
+}
+
+#data .button-row {
+  margin-top: 0;
+}
+
+.team-list {
+  list-style: none;
+}
+
+.team-list li {
+  padding: 8px 0;
+}
+
+/* === ANIMATIONS === */
+
+/* A panel animates each time it is shown, because removing "hidden" restarts its animation */
+.panel,
+.fade-in {
+  animation: slide-in 0.3s ease-out;
+}
+
+.grow-right {
+  transform-origin: left;
+  animation: grow-right var(--slow) ease-out;
+}
+
+@keyframes slide-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+}
+
+@keyframes grow-right {
+  from {
+    transform: scaleX(0);
+  }
+}
+
+@keyframes grow-up {
+  from {
+    transform: scaleY(0);
+  }
+}
+
+/* === PHONE === */
+
+@media (max-width: 767px) {
+  .desktop-only {
+    display: none;
+  }
+
+  .phone-only {
+    display: block;
+  }
+
+  .main-number {
+    font-size: 32px;
+  }
+
+  .menu {
+    position: fixed;
+    top: auto;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    z-index: 2;
+    flex-direction: row;
+    gap: 0;
+    width: auto;
+    height: auto;
+    padding: 8px 4px;
+    border-top: 1px solid var(--border);
+    border-right: none;
+  }
+
+  .menu button {
+    flex: 1 1 auto;
+    padding: 0 2px;
+    font-size: 14px;
+    text-align: center;
+    white-space: nowrap;
+  }
+
+  /* Opens above the More button. Fades like the dialogs. */
+  .more-menu {
+    position: absolute;
+    right: 8px;
+    bottom: 100%;
+    width: 144px;
+    margin-bottom: 8px;
+    padding: 8px;
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    background: var(--surface);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(8px);
+    transition: opacity var(--fast), transform var(--fast), visibility 0s var(--fast);
+  }
+
+  .more-menu.open {
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+    transition: opacity var(--fast), transform var(--fast);
+  }
+
+  /* The bottom space keeps the last row clear of the fixed button and menu */
+  .content {
+    padding: 16px 16px 136px;
+  }
+
+  .floating-add {
+    position: fixed;
+    right: 16px;
+    bottom: 76px;
+    z-index: 1;
+  }
+
+  .toast {
+    bottom: 136px;
+  }
+
+  .card,
+  .balance {
+    padding: 16px;
+  }
+
+  .two-columns {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .filters {
+    display: none;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .filters.open {
+    display: grid;
+    animation: slide-in 0.3s ease-out;
+  }
+
+  /* Each table row becomes a card */
+  .transaction-table thead {
+    display: none;
+  }
+
+  .transaction-table tbody {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .transaction-table tr {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 4px 8px;
+    padding: 16px;
+    border-radius: 16px;
+    background: var(--surface);
+  }
+
+  .transaction-table td {
+    width: auto;
+    padding: 0;
+    border: none;
+  }
+
+  .cell-description {
+    grid-row: 1;
+    grid-column: 1;
+  }
+
+  .cell-amount {
+    grid-row: 1;
+    grid-column: 2;
+  }
+
+  .cell-date {
+    grid-row: 2;
+    grid-column: 1;
+  }
+
+  .cell-category {
+    grid-row: 3;
+    grid-column: 1;
+  }
+
+  .cell-actions {
+    grid-row: 2 / 4;
+    grid-column: 2;
+  }
+
+  #transactionCard {
+    padding: 0;
+    background: none;
+  }
+
+  .chart {
+    gap: 0;
+  }
+
+  #reports .table-card {
+    padding: 8px;
+  }
+
+  .report-table th,
+  .report-table td {
+    padding-right: 4px;
+    padding-left: 4px;
+    font-size: 13px;
+  }
+}
+
+/* Some people turn animations off in their system settings */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}

@@ -123,6 +123,12 @@ Define these once as CSS variables in `:root`. Never write a hex value anywhere 
 - Money: `₺1.200`, with decimals only when needed (`₺85,50`). Use one shared function based on `toLocaleString("tr-TR")`.
 - Date in lists: `12 Dec 2026`. Month selector: `December 2026`.
 
+**Animations**
+- Short and calm: 0.2s for buttons, dialogs and the toast, 0.3s for panels, 0.6s for bars.
+- Made with CSS `transition` and `@keyframes`. JavaScript only adds or removes a class.
+- Panels slide in, bars grow, the dialog and toast fade, a deleted row fades out.
+- All of them are off when the system asks for reduced motion.
+
 ## 7. Layout
 
 Breakpoint: **768px**.
@@ -138,6 +144,7 @@ Breakpoint: **768px**.
 The page never scrolls horizontally.
 
 Menu order: `Dashboard`, `Transactions`, `Budget`, `Reports`, `Data`, `Team`.
+On phones `Data` and `Team` open from a `More` button, so the bottom menu has five items.
 
 ## 8. Panels
 

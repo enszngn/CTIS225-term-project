@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Student Budget Manager</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div id="app" class="app">
+
+    <nav id="menu" class="menu" aria-label="Menu">
+      <button type="button" data-panel="dashboard">Dashboard</button>
+      <button type="button" data-panel="transactions">Transactions</button>
+      <button type="button" data-panel="budget">Budget</button>
+      <button type="button" data-panel="reports">Reports</button>
+      <!-- On phones these two open above the More button -->
+      <div id="moreMenu" class="more-menu">
+        <button type="button" data-panel="data">Data</button>
+        <button type="button" data-panel="team">Team</button>
+      </div>
+      <button type="button" id="moreButton" class="phone-only" aria-expanded="false" aria-controls="moreMenu">More</button>
+    </nav>
+
+    <main class="content">
+
+      <!-- Shown on every panel except the Dashboard -->
+      <header id="topBar" class="top-bar">
+        <h1 id="panelTitle"></h1>
+        <button type="button" class="button primary desktop-only" data-add="expense">+ Expense</button>
+      </header>
+
+      <section id="dashboard" class="panel" aria-label="Dashboard">
+        <div class="balance">
+          <div class="selector">
+            <button type="button" data-month-step="-1" aria-label="Previous month">‹</button>
+            <span class="month-label"></span>
+            <button type="button" data-month-step="1" aria-label="Next month">›</button>
+          </div>
+          <p>Net balance</p>
+          <p id="balanceNet" class="main-number"></p>
+          <p class="totals">
+            <span id="balanceIncome"></span>
+            <span id="balanceExpenses"></span>
+          </p>
+          <div id="balanceBar" class="bar-track">
+            <div class="bar-fill"></div>
+          </div>
+          <p><span id="balanceBudgetText"></span></p>
+          <div class="button-row">
+            <button type="button" id="balanceSetBudget" class="button on-green">Set a budget</button>
+            <button type="button" class="button on-green push-right" data-add="income">+ Income</button>
+            <button type="button" class="button on-green-primary desktop-only" data-add="expense">+ Expense</button>
+          </div>
+        </div>
+
+        <div class="two-columns">
+          <div class="card">
+            <h2>Categories</h2>
+            <div id="dashboardCategories"></div>
+          </div>
+          <div class="card">
+            <div class="card-header">
+              <h2>Recent</h2>
+              <button type="button" id="viewAll" class="button text-button">View all</button>
+            </div>
+            <div id="recentList"></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="transactions" class="panel" aria-label="Transactions" hidden>
+        <div class="search-row">
+          <div class="field">
+            <label for="searchInput">Search</label>
+            <input type="search" id="searchInput" autocomplete="off">
+          </div>
+          <button type="button" id="filterToggle" class="button secondary phone-only" aria-expanded="false" aria-controls="filters">Filter</button>
+        </div>
+        <div id="filters" class="filters">
+          <div class="field">
+            <label for="filterType">Type</label>
+            <select id="filterType">
+              <option value="all">All types</option>
+              <option value="income">Income</option>
+              <option value="expense">Expense</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="filterCategory">Category</label>
+            <select id="filterCategory"></select>
+          </div>
+          <div class="field">
+            <label for="filterMonth">Month</label>
+            <select id="filterMonth"></select>
+          </div>
+          <div class="field">
+            <label for="sortOrder">Sort</label>
+            <select id="sortOrder">
+              <option value="date-desc">Newest first</option>
+              <option value="date-asc">Oldest first</option>
+              <option value="amount-desc">Highest amount</option>
+              <option value="amount-asc">Lowest amount</option>
+            </select>
+          </div>
+        </div>
+        <p id="resultCount" class="muted" role="status"></p>
+        <div id="transactionCard" class="card table-card">
+          <table class="transaction-table">
+            <thead>
+              <tr>
+                <th>Date</th>
+                <th>Description</th>
+                <th>Category</th>
+                <th class="number">Amount</th>
+                <th><span class="visually-hidden">Actions</span></th>
+              </tr>
+            </thead>
+            <tbody id="transactionRows"></tbody>
+          </table>
+        </div>
+        <div id="noResults" class="empty-state">
+          <p id="noResultsText"></p>
+          <button type="button" id="clearFilters" class="button secondary">Clear filters</button>
+        </div>
+      </section>
+
+      <section id="budget" class="panel" aria-label="Budget" hidden>
+        <div class="selector">
+          <button type="button" data-month-step="-1" aria-label="Previous month">‹</button>
+          <span class="month-label"></span>
+          <button type="button" data-month-step="1" aria-label="Next month">›</button>
+        </div>
+        <div class="card">
+          <p id="budgetText" class="main-number"></p>
+          <div id="budgetBar" class="bar-track">
+            <div class="bar-fill"></div>
+          </div>
+          <dl class="figures">
+            <div id="budgetLimitFigure">
+              <dt>Limit</dt>
+              <dd id="budgetLimit"></dd>
+            </div>
+            <div>
+              <dt>Spent</dt>
+              <dd id="budgetSpent"></dd>
+            </div>
+            <div id="budgetRemainingFigure">
+              <dt>Remaining</dt>
+              <dd id="budgetRemaining"></dd>
+            </div>
+          </dl>
+          <div id="budgetButtons" class="button-row">
+            <button type="button" id="setBudget" class="button primary">Set a budget</button>
+            <button type="button" id="editBudget" class="button secondary">Edit</button>
+            <button type="button" id="removeBudget" class="button secondary">Remove</button>
+          </div>
+          <form id="budgetForm" class="fade-in" novalidate hidden>
+            <div class="field">
+              <label for="budgetInput">Limit</label>
+              <input type="text" id="budgetInput" inputmode="decimal" maxlength="12" autocomplete="off" aria-describedby="budgetError">
+              <p id="budgetError" class="error"></p>
+            </div>
+            <div class="button-row">
+              <button type="submit" class="button primary">Save</button>
+              <button type="button" id="cancelBudget" class="button secondary">Cancel</button>
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <section id="reports" class="panel" aria-label="Reports" hidden>
+        <div class="selector">
+          <button type="button" data-year-step="-1" aria-label="Previous year">‹</button>
+          <span id="yearLabel"></span>
+          <button type="button" data-year-step="1" aria-label="Next year">›</button>
+        </div>
+        <div class="card">
+          <p class="muted">Net balance</p>
+          <p id="reportNet" class="main-number"></p>
+          <p class="totals">
+            <span id="reportIncome" class="income"></span>
+            <span id="reportExpenses" class="expense"></span>
+          </p>
+          <p class="totals muted">
+            <span id="reportAverage"></span>
+            <span id="reportHighest"></span>
+          </p>
+        </div>
+        <div class="card">
+          <div class="card-header">
+            <h2>Months</h2>
+            <p class="legend">
+              <span class="income">↑ Income</span>
+              <span class="expense">↓ Expenses</span>
+            </p>
+          </div>
+          <div id="monthChart" class="chart"></div>
+        </div>
+        <div class="card table-card">
+          <table class="report-table">
+            <thead>
+              <tr>
+                <th>Month</th>
+                <th class="number">Income</th>
+                <th class="number">Expenses</th>
+                <th class="number">Net</th>
+              </tr>
+            </thead>
+            <tbody id="reportRows"></tbody>
+            <tfoot id="reportTotal"></tfoot>
+          </table>
+        </div>
+        <div class="card">
+          <h2>Categories</h2>
+          <div id="reportCategories"></div>
+        </div>
+      </section>
+
+      <section id="data" class="panel" aria-label="Data" hidden>
+        <div class="card">
+          <div class="button-row">
+            <button type="button" id="exportButton" class="button primary">Export</button>
+            <button type="button" id="importButton" class="button secondary">Import</button>
+          </div>
+          <input type="file" id="importFile" accept=".json,application/json" aria-label="Import file" hidden>
+          <p id="importError" class="error" role="alert"></p>
+        </div>
+      </section>
+
+      <section id="team" class="panel" aria-label="Team" hidden>
+        <ul class="card team-list">
+          <li>Enes Zengin</li>
+          <li>Denizalp Sağlık</li>
+          <li>Ege Karaer</li>
+        </ul>
+      </section>
+
+    </main>
+
+    <button type="button" class="button primary phone-only floating-add" data-add="expense">+ Expense</button>
+  </div>
+
+  <!-- Add / edit dialog -->
+  <div id="formModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="formTitle">
+    <form id="transactionForm" class="modal-box" novalidate>
+      <h2 id="formTitle"></h2>
+      <div id="typeButtons" class="choice-grid type-grid">
+        <button type="button" class="choice" data-type="expense">− Expense</button>
+        <button type="button" class="choice" data-type="income">+ Income</button>
+      </div>
+      <div class="field">
+        <label for="amountInput">Amount</label>
+        <input type="text" id="amountInput" inputmode="decimal" maxlength="12" autocomplete="off" aria-describedby="amountError">
+        <p id="amountError" class="error"></p>
+      </div>
+      <div class="field">
+        <span id="categoryLabel" class="label">Category</span>
+        <div id="categoryButtons" class="choice-grid" role="group" aria-labelledby="categoryLabel" aria-describedby="categoryError"></div>
+        <p id="categoryError" class="error"></p>
+      </div>
+      <div class="field">
+        <label for="dateInput">Date</label>
+        <input type="date" id="dateInput" max="9999-12-31" aria-describedby="dateError">
+        <p id="dateError" class="error"></p>
+      </div>
+      <div class="field">
+        <label for="descriptionInput">Description</label>
+        <input type="text" id="descriptionInput" maxlength="100" autocomplete="off" aria-describedby="descriptionError">
+        <p id="descriptionError" class="error"></p>
+      </div>
+      <div class="button-row">
+        <button type="submit" class="button primary">Save</button>
+        <button type="button" class="button secondary" data-close>Cancel</button>
+      </div>
+    </form>
+  </div>
+
+  <!-- Delete / import confirmation -->
+  <div id="confirmModal" class="modal" role="alertdialog" aria-modal="true" aria-labelledby="confirmMessage">
+    <div class="modal-box">
+      <p id="confirmMessage"></p>
+      <div class="button-row">
+        <button type="button" id="confirmYes" class="button danger"></button>
+        <button type="button" id="confirmNo" class="button secondary" data-close>Cancel</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status"></div>
+
+  <script src="js/storage.js"></script>
+  <script src="js/calc.js"></script>
+  <script src="js/form.js"></script>
+  <script src="js/dashboard.js"></script>
+  <script src="js/transactions.js"></script>
+  <script src="js/budget.js"></script>
+  <script src="js/reports.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

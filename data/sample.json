@@ -1,0 +1,3165 @@
+{
+  "transactions": [
+    {
+      "id": "t1",
+      "type": "income",
+      "amount": 9000,
+      "category": "Family Support",
+      "date": "2025-01-01",
+      "description": "Aile desteği"
+    },
+    {
+      "id": "t2",
+      "type": "expense",
+      "amount": 305,
+      "category": "Transportation",
+      "date": "2025-01-02",
+      "description": "Aylık ulaşım kartı"
+    },
+    {
+      "id": "t3",
+      "type": "expense",
+      "amount": 5200,
+      "category": "Housing",
+      "date": "2025-01-03",
+      "description": "Yurt ücreti"
+    },
+    {
+      "id": "t4",
+      "type": "expense",
+      "amount": 59.99,
+      "category": "Subscriptions",
+      "date": "2025-01-05",
+      "description": "Spotify"
+    },
+    {
+      "id": "t5",
+      "type": "expense",
+      "amount": 375,
+      "category": "Health",
+      "date": "2025-01-05",
+      "description": "Diş kontrolü"
+    },
+    {
+      "id": "t6",
+      "type": "income",
+      "amount": 3000,
+      "category": "Scholarship",
+      "date": "2025-01-08",
+      "description": "Burs ödemesi"
+    },
+    {
+      "id": "t7",
+      "type": "expense",
+      "amount": 229.99,
+      "category": "Subscriptions",
+      "date": "2025-01-11",
+      "description": "Netflix"
+    },
+    {
+      "id": "t8",
+      "type": "expense",
+      "amount": 150,
+      "category": "Transportation",
+      "date": "2025-01-12",
+      "description": "Taksi"
+    },
+    {
+      "id": "t9",
+      "type": "expense",
+      "amount": 440,
+      "category": "Food",
+      "date": "2025-01-12",
+      "description": "Ev yemeği malzemeleri"
+    },
+    {
+      "id": "t10",
+      "type": "expense",
+      "amount": 1175,
+      "category": "Shopping",
+      "date": "2025-01-12",
+      "description": "Nevresim takımı"
+    },
+    {
+      "id": "t11",
+      "type": "expense",
+      "amount": 250,
+      "category": "Food",
+      "date": "2025-01-14",
+      "description": "Pide"
+    },
+    {
+      "id": "t12",
+      "type": "expense",
+      "amount": 195,
+      "category": "Education",
+      "date": "2025-01-14",
+      "description": "Fotokopi ve çıktı"
+    },
+    {
+      "id": "t13",
+      "type": "expense",
+      "amount": 195,
+      "category": "Food",
+      "date": "2025-01-15",
+      "description": "Kahve ve kek"
+    },
+    {
+      "id": "t14",
+      "type": "expense",
+      "amount": 120,
+      "category": "Other",
+      "date": "2025-01-18",
+      "description": "Doğum günü hediyesi"
+    },
+    {
+      "id": "t15",
+      "type": "expense",
+      "amount": 795,
+      "category": "Food",
+      "date": "2025-01-19",
+      "description": "Haftalık market"
+    },
+    {
+      "id": "t16",
+      "type": "expense",
+      "amount": 85,
+      "category": "Food",
+      "date": "2025-01-20",
+      "description": "Simit ve çay"
+    },
+    {
+      "id": "t17",
+      "type": "expense",
+      "amount": 530,
+      "category": "Entertainment",
+      "date": "2025-01-26",
+      "description": "Tiyatro bileti"
+    },
+    {
+      "id": "t18",
+      "type": "income",
+      "amount": 9000,
+      "category": "Family Support",
+      "date": "2025-02-01",
+      "description": "Aile desteği"
+    },
+    {
+      "id": "t19",
+      "type": "expense",
+      "amount": 315,
+      "category": "Transportation",
+      "date": "2025-02-02",
+      "description": "Aylık ulaşım kartı"
+    },
+    {
+      "id": "t20",
+      "type": "expense",
+      "amount": 5200,
+      "category": "Housing",
+      "date": "2025-02-03",
+      "description": "Yurt ücreti"
+    },
+    {
+      "id": "t21",
+      "type": "expense",
+      "amount": 60,
+      "category": "Food",
+      "date": "2025-02-04",
+      "description": "Simit ve çay"
+    },
+    {
+      "id": "t22",
+      "type": "expense",
+      "amount": 59.99,
+      "category": "Subscriptions",
+      "date": "2025-02-05",
+      "description": "Spotify"
+    },
+    {
+      "id": "t23",
+      "type": "expense",
+      "amount": 510,
+      "category": "Housing",
+      "date": "2025-02-06",
+      "description": "İnternet faturası"
+    },
+    {
+      "id": "t24",
+      "type": "income",
+      "amount": 3000,
+      "category": "Scholarship",
+      "date": "2025-02-08",
+      "description": "Burs ödemesi"
+    },
+    {
+      "id": "t25",
+      "type": "expense",
+      "amount": 275,
+      "category": "Food",
+      "date": "2025-02-10",
+      "description": "Pide"
+    },
+    {
+      "id": "t26",
+      "type": "expense",
+      "amount": 229.99,
+      "category": "Subscriptions",
+      "date": "2025-02-11",
+      "description": "Netflix"
+    },
+    {
+      "id": "t27",
+      "type": "expense",
+      "amount": 245,
+      "category": "Other",
+      "date": "2025-02-11",
+      "description": "Kargo ücreti"
+    },
+    {
+      "id": "t28",
+      "type": "expense",
+      "amount": 665.5,
+      "category": "Food",
+      "date": "2025-02-12",
+      "description": "Ev yemeği malzemeleri"
+    },
+    {
+      "id": "t29",
+      "type": "expense",
+      "amount": 3200,
+      "category": "Education",
+      "date": "2025-02-12",
+      "description": "Bahar dönemi kitapları"
+    },
+    {
+      "id": "t30",
+      "type": "income",
+      "amount": 4400,
+      "category": "Part-time Job",
+      "date": "2025-02-15",
+      "description": "Kafe maaşı"
+    },
+    {
+      "id": "t31",
+      "type": "expense",
+      "amount": 425,
+      "category": "Food",
+      "date": "2025-02-19",
+      "description": "Arkadaşlarla akşam yemeği"
+    },
+    {
+      "id": "t32",
+      "type": "expense",
+      "amount": 80,
+      "category": "Food",
+      "date": "2025-02-25",
+      "description": "Türk kahvesi"
+    },
+    {
+      "id": "t33",
+      "type": "expense",
+      "amount": 580,
+      "category": "Entertainment",
+      "date": "2025-02-26",
+      "description": "Tiyatro bileti"
+    },
+    {
+      "id": "t34",
+      "type": "expense",
+      "amount": 190,
+      "category": "Education",
+      "date": "2025-02-28",
+      "description": "Fotokopi ve çıktı"
+    },
+    {
+      "id": "t35",
+      "type": "income",
+      "amount": 9000,
+      "category": "Family Support",
+      "date": "2025-03-01",
+      "description": "Aile desteği"
+    },
+    {
+      "id": "t36",
+      "type": "expense",
+      "amount": 195,
+      "category": "Food",
+      "date": "2025-03-01",
+      "description": "Kahve ve kek"
+    },
+    {
+      "id": "t37",
+      "type": "expense",
+      "amount": 300,
+      "category": "Transportation",
+      "date": "2025-03-02",
+      "description": "Aylık ulaşım kartı"
+    },
+    {
+      "id": "t38",
+      "type": "expense",
+      "amount": 5200,
+      "category": "Housing",
+      "date": "2025-03-03",
+      "description": "Yurt ücreti"
+    },
+    {
+      "id": "t39",
+      "type": "expense",
+      "amount": 185,
+      "category": "Food",
+      "date": "2025-03-03",
+      "description": "Pide"
+    },
+    {
+      "id": "t40",
+      "type": "expense",
+      "amount": 59.99,
+      "category": "Subscriptions",
+      "date": "2025-03-05",
+      "description": "Spotify"
+    },
+    {
+      "id": "t41",
+      "type": "expense",
+      "amount": 70.5,
+      "category": "Food",
+      "date": "2025-03-06",
+      "description": "Türk kahvesi"
+    },
+    {
+      "id": "t42",
+      "type": "income",
+      "amount": 3000,
+      "category": "Scholarship",
+      "date": "2025-03-08",
+      "description": "Burs ödemesi"
+    },
+    {
+      "id": "t43",
+      "type": "expense",
+      "amount": 229.99,
+      "category": "Subscriptions",
+      "date": "2025-03-11",
+      "description": "Netflix"
+    },
+    {
+      "id": "t44",
+      "type": "expense",
+      "amount": 560,
+      "category": "Food",
+      "date": "2025-03-13",
+      "description": "Arkadaşlarla akşam yemeği"
+    },
+    {
+      "id": "t45",
+      "type": "income",
+      "amount": 4115,
+      "category": "Part-time Job",
+      "date": "2025-03-15",
+      "description": "Kafe maaşı"
+    },
+    {
+      "id": "t46",
+      "type": "expense",
+      "amount": 575.5,
+      "category": "Food",
+      "date": "2025-03-15",
+      "description": "Ev yemeği malzemeleri"
+    },
+    {
+      "id": "t47",
+      "type": "expense",
+      "amount": 205,
+      "category": "Entertainment",
+      "date": "2025-03-22",
+      "description": "Müze girişi"
+    },
+    {
+      "id": "t48",
+      "type": "income",
+      "amount": 9000,
+      "category": "Family Support",
+      "date": "2025-04-01",
+      "description": "Aile desteği"
+    },
+    {
+      "id": "t49",
+      "type": "expense",
+      "amount": 335,
+      "category": "Transportation",
+      "date": "2025-04-02",
+      "description": "Aylık ulaşım kartı"
+    },
+    {
+      "id": "t50",
+      "type": "expense",
+      "amount": 205.5,
+      "category": "Food",
+      "date": "2025-04-02",
+      "description": "Pide"
+    },
+    {
+      "id": "t51",
+      "type": "expense",
+      "amount": 5200,
+      "category": "Housing",
+      "date": "2025-04-03",
+      "description": "Yurt ücreti"
+    },
+    {
+      "id": "t52",
+      "type": "expense",
+      "amount": 59.99,
+      "category": "Subscriptions",
+      "date": "2025-04-05",
+      "description": "Spotify"
+    },
+    {
+      "id": "t53",
+      "type": "expense",
+      "amount": 410,
+      "category": "Housing",
+      "date": "2025-04-06",
+      "description": "İnternet faturası"
+    },
+    {
+      "id": "t54",
+      "type": "income",
+      "amount": 3000,
+      "category": "Scholarship",
+      "date": "2025-04-08",
+      "description": "Burs ödemesi"
+    },
+    {
+      "id": "t55",
+      "type": "expense",
+      "amount": 229.99,
+      "category": "Subscriptions",
+      "date": "2025-04-11",
+      "description": "Netflix"
+    },
+    {
+      "id": "t56",
+      "type": "expense",
+      "amount": 160,
+      "category": "Food",
+      "date": "2025-04-11",
+      "description": "Kahve ve kek"
+    },
+    {
+      "id": "t57",
+      "type": "expense",
+      "amount": 310,
+      "category": "Entertainment",
+      "date": "2025-04-12",
+      "description": "Müze girişi"
+    },
+    {
+      "id": "t58",
+      "type": "expense",
+      "amount": 110.5,
+      "category": "Food",
+      "date": "2025-04-14",
+      "description": "Kampüs yemekhanesi"
+    },
+    {
+      "id": "t59",
+      "type": "income",
+      "amount": 4175,
+      "category": "Part-time Job",
+      "date": "2025-04-15",
+      "description": "Kafe maaşı"
+    },
+    {
+      "id": "t60",
+      "type": "expense",
+      "amount": 195,
+      "category": "Health",
+      "date": "2025-04-20",
+      "description": "Diş kontrolü"
+    },
+    {
+      "id": "t61",
+      "type": "expense",
+      "amount": 300,
+      "category": "Transportation",
+      "date": "2025-04-22",
+      "description": "Taksi"
+    },
+    {
+      "id": "t62",
+      "type": "expense",
+      "amount": 220,
+      "category": "Education",
+      "date": "2025-04-25",
+      "description": "Fotokopi ve çıktı"
+    },
+    {
+      "id": "t63",
+      "type": "expense",
+      "amount": 765,
+      "category": "Food",
+      "date": "2025-04-26",
+      "description": "Haftalık market"
+    },
+    {
+      "id": "t64",
+      "type": "expense",
+      "amount": 100,
+      "category": "Food",
+      "date": "2025-04-26",
+      "description": "Türk kahvesi"
+    },
+    {
+      "id": "t65",
+      "type": "income",
+      "amount": 440,
+      "category": "Other",
+      "date": "2025-04-28",
+      "description": "İkinci el kitap satışı"
+    },
+    {
+      "id": "t66",
+      "type": "income",
+      "amount": 9000,
+      "category": "Family Support",
+      "date": "2025-05-01",
+      "description": "Aile desteği"
+    },
+    {
+      "id": "t67",
+      "type": "expense",
+      "amount": 365,
+      "category": "Transportation",
+      "date": "2025-05-02",
+      "description": "Aylık ulaşım kartı"
+    },
+    {
+      "id": "t68",
+      "type": "expense",
+      "amount": 5200,
+      "category": "Housing",
+      "date": "2025-05-03",
+      "description": "Yurt ücreti"
+    },
+    {
+      "id": "t69",
+      "type": "expense",
+      "amount": 130,
+      "category": "Food",
+      "date": "2025-05-04",
+      "description": "Kampüs yemekhanesi"
+    },
+    {
+      "id": "t70",
+      "type": "expense",
+      "amount": 59.99,
+      "category": "Subscriptions",
+      "date": "2025-05-05",
+      "description": "Spotify"
+    },
+    {
+      "id": "t71",
+      "type": "income",
+      "amount": 3000,
+      "category": "Scholarship",
+      "date": "2025-05-08",
+      "description": "Burs ödemesi"
+    },
+    {
+      "id": "t72",
+      "type": "expense",
+      "amount": 165,
+      "category": "Education",
+      "date": "2025-05-10",
+      "description": "Fotokopi ve çıktı"
+    },
+    {
+      "id": "t73",
+      "type": "expense",
+      "amount": 229.99,
+      "category": "Subscriptions",
+      "date": "2025-05-11",
+      "description": "Netflix"
+    },
+    {
+      "id": "t74",
+      "type": "expense",
+      "amount": 225,
+      "category": "Food",
+      "date": "2025-05-13",
+      "description": "Pide"
+    },
+    {
+      "id": "t75",
+      "type": "income",
+      "amount": 3320,
+      "category": "Part-time Job",
+      "date": "2025-05-15",
+      "description": "Kafe maaşı"
+    },
+    {
+      "id": "t76",
+      "type": "expense",
+      "amount": 420,
+      "category": "Food",
+      "date": "2025-05-17",
+      "description": "Ev yemeği malzemeleri"
+    },
+    {
+      "id": "t77",
+      "type": "expense",
+      "amount": 65,
+      "category": "Food",
+      "date": "2025-05-18",
+      "description": "Simit ve çay"
+    },
+    {
+      "id": "t78",
+      "type": "expense",
+      "amount": 300,
+      "category": "Transportation",
+      "date": "2025-05-19",
+      "description": "Taksi"
+    },
+    {
+      "id": "t79",
+      "type": "expense",
+      "amount": 75,
+      "category": "Food",
+      "date": "2025-05-19",
+      "description": "Türk kahvesi"
+    },
+    {
+      "id": "t80",
+      "type": "expense",
+      "amount": 230,
+      "category": "Other",
+      "date": "2025-05-21",
+      "description": "Doğum günü hediyesi"
+    },
+    {
+      "id": "t81",
+      "type": "expense",
+      "amount": 435,
+      "category": "Entertainment",
+      "date": "2025-05-22",
+      "description": "Tiyatro bileti"
+    },
+    {
+      "id": "t82",
+      "type": "expense",
+      "amount": 435,
+      "category": "Shopping",
+      "date": "2025-05-23",
+      "description": "Nevresim takımı"
+    },
+    {
+      "id": "t83",
+      "type": "income",
+      "amount": 9000,
+      "category": "Family Support",
+      "date": "2025-06-01",
+      "description": "Aile desteği"
+    },
+    {
+      "id": "t84",
+      "type": "expense",
+      "amount": 300,
+      "category": "Transportation",
+      "date": "2025-06-02",
+      "description": "Aylık ulaşım kartı"
+    },
+    {
+      "id": "t85",
+      "type": "expense",
+      "amount": 5200,
+      "category": "Housing",
+      "date": "2025-06-03",
+      "description": "Yurt ücreti"
+    },
+    {
+      "id": "t86",
+      "type": "expense",
+      "amount": 59.99,
+      "category": "Subscriptions",
+      "date": "2025-06-05",
+      "description": "Spotify"
+    },
+    {
+      "id": "t87",
+      "type": "expense",
+      "amount": 485,
+      "category": "Housing",
+      "date": "2025-06-06",
+      "description": "İnternet faturası"
+    },
+    {
+      "id": "t88",
+      "type": "income",
+      "amount": 3000,
+      "category": "Scholarship",
+      "date": "2025-06-08",
+      "description": "Burs ödemesi"
+    },
+    {
+      "id": "t89",
+      "type": "expense",
+      "amount": 229.99,
+      "category": "Subscriptions",
+      "date": "2025-06-11",
+      "description": "Netflix"
+    },
+    {
+      "id": "t90",
+      "type": "expense",
+      "amount": 1010.5,
+      "category": "Food",
+      "date": "2025-06-11",
+      "description": "Haftalık market"
+    },
+    {
+      "id": "t91",
+      "type": "expense",
+      "amount": 225,
+      "category": "Entertainment",
+      "date": "2025-06-16",
+      "description": "Müze girişi"
+    },
+    {
+      "id": "t92",
+      "type": "expense",
+      "amount": 145,
+      "category": "Food",
+      "date": "2025-06-17",
+      "description": "Kampüs yemekhanesi"
+    },
+    {
+      "id": "t93",
+      "type": "expense",
+      "amount": 245,
+      "category": "Food",
+      "date": "2025-06-18",
+      "description": "Pide"
+    },
+    {
+      "id": "t94",
+      "type": "expense",
+      "amount": 135,
+      "category": "Health",
+      "date": "2025-06-19",
+      "description": "Vitamin"
+    },
+    {
+      "id": "t95",
+      "type": "expense",
+      "amount": 55,
+      "category": "Food",
+      "date": "2025-06-21",
+      "description": "Simit ve çay"
+    },
+    {
+      "id": "t96",
+      "type": "expense",
+      "amount": 70,
+      "category": "Food",
+      "date": "2025-06-28",
+      "description": "Türk kahvesi"
+    },
+    {
+      "id": "t97",
+      "type": "income",
+      "amount": 9000,
+      "category": "Family Support",
+      "date": "2025-07-01",
+      "description": "Aile desteği"
+    },
+    {
+      "id": "t98",
+      "type": "expense",
+      "amount": 380,
+      "category": "Transportation",
+      "date": "2025-07-02",
+      "description": "Aylık ulaşım kartı"
+    },
+    {
+      "id": "t99",
+      "type": "expense",
+      "amount": 5200,
+      "category": "Housing",
+      "date": "2025-07-03",
+      "description": "Yurt ücreti"
+    },
+    {
+      "id": "t100",
+      "type": "expense",
+      "amount": 105,
+      "category": "Food",
+      "date": "2025-07-04",
+      "description": "Türk kahvesi"
+    },
+    {
+      "id": "t101",
+      "type": "expense",
+      "amount": 59.99,
+      "category": "Subscriptions",
+      "date": "2025-07-05",
+      "description": "Spotify"
+    },
+    {
+      "id": "t102",
+      "type": "expense",
+      "amount": 1090,
+      "category": "Food",
+      "date": "2025-07-07",
+      "description": "Haftalık market"
+    },
+    {
+      "id": "t103",
+      "type": "expense",
+      "amount": 460,
+      "category": "Food",
+      "date": "2025-07-09",
+      "description": "Arkadaşlarla akşam yemeği"
+    },
+    {
+      "id": "t104",
+      "type": "expense",
+      "amount": 229.99,
+      "category": "Subscriptions",
+      "date": "2025-07-11",
+      "description": "Netflix"
+    },
+    {
+      "id": "t105",
+      "type": "expense",
+      "amount": 1450,
+      "category": "Transportation",
+      "date": "2025-07-13",
+      "description": "Otobüs bileti İzmir"
+    },
+    {
+      "id": "t106",
+      "type": "expense",
+      "amount": 4200,
+      "category": "Entertainment",
+      "date": "2025-07-14",
+      "description": "Yaz tatili konaklama"
+    },
+    {
+      "id": "t107",
+      "type": "income",
+      "amount": 6005,
+      "category": "Part-time Job",
+      "date": "2025-07-15",
+      "description": "Kafe maaşı"
+    },
+    {
+      "id": "t108",
+      "type": "expense",
+      "amount": 280.5,
+      "category": "Food",
+      "date": "2025-07-17",
+      "description": "Pide"
+    },
+    {
+      "id": "t109",
+      "type": "expense",
+      "amount": 125,
+      "category": "Other",
+      "date": "2025-07-25",
+      "description": "Doğum günü hediyesi"
+    },
+    {
+      "id": "t110",
+      "type": "expense",
+      "amount": 515.5,
+      "category": "Food",
+      "date": "2025-07-27",
+      "description": "Ev yemeği malzemeleri"
+    },
+    {
+      "id": "t111",
+      "type": "expense",
+      "amount": 185,
+      "category": "Transportation",
+      "date": "2025-07-28",
+      "description": "Taksi"
+    },
+    {
+      "id": "t112",
+      "type": "expense",
+      "amount": 200,
+      "category": "Entertainment",
+      "date": "2025-07-28",
+      "description": "Müze girişi"
+    },
+    {
+      "id": "t113",
+      "type": "income",
+      "amount": 9000,
+      "category": "Family Support",
+      "date": "2025-08-01",
+      "description": "Aile desteği"
+    },
+    {
+      "id": "t114",
+      "type": "expense",
+      "amount": 360,
+      "category": "Transportation",
+      "date": "2025-08-02",
+      "description": "Aylık ulaşım kartı"
+    },
+    {
+      "id": "t115",
+      "type": "expense",
+      "amount": 125,
+      "category": "Food",
+      "date": "2025-08-02",
+      "description": "Kampüs yemekhanesi"
+    },
+    {
+      "id": "t116",
+      "type": "expense",
+      "amount": 5200,
+      "category": "Housing",
+      "date": "2025-08-03",
+      "description": "Yurt ücreti"
+    },
+    {
+      "id": "t117",
+      "type": "expense",
+      "amount": 59.99,
+      "category": "Subscriptions",
+      "date": "2025-08-05",
+      "description": "Spotify"
+    },
+    {
+      "id": "t118",
+      "type": "expense",
+      "amount": 505,
+      "category": "Housing",
+      "date": "2025-08-06",
+      "description": "İnternet faturası"
+    },
+    {
+      "id": "t119",
+      "type": "expense",
+      "amount": 460,
+      "category": "Shopping",
+      "date": "2025-08-06",
+      "description": "Masa ışığı"
+    },
+    {
+      "id": "t120",
+      "type": "expense",
+      "amount": 850.5,
+      "category": "Food",
+      "date": "2025-08-07",
+      "description": "Haftalık market"
+    },
+    {
+      "id": "t121",
+      "type": "expense",
+      "amount": 435,
+      "category": "Entertainment",
+      "date": "2025-08-08",
+      "description": "Masa oyunu kafe"
+    },
+    {
+      "id": "t122",
+      "type": "expense",
+      "amount": 229.99,
+      "category": "Subscriptions",
+      "date": "2025-08-11",
+      "description": "Netflix"
+    },
+    {
+      "id": "t123",
+      "type": "income",
+      "amount": 6165,
+      "category": "Part-time Job",
+      "date": "2025-08-15",
+      "description": "Kafe maaşı"
+    },
+    {
+      "id": "t124",
+      "type": "expense",
+      "amount": 560,
+      "category": "Food",
+      "date": "2025-08-21",
+      "description": "Ev yemeği malzemeleri"
+    },
+    {
+      "id": "t125",
+      "type": "expense",
+      "amount": 230,
+      "category": "Food",
+      "date": "2025-08-25",
+      "description": "Pide"
+    },
+    {
+      "id": "t126",
+      "type": "expense",
+      "amount": 80,
+      "category": "Food",
+      "date": "2025-08-25",
+      "description": "Türk kahvesi"
+    },
+    {
+      "id": "t127",
+      "type": "expense",
+      "amount": 270,
+      "category": "Transportation",
+      "date": "2025-08-27",
+      "description": "Taksi"
+    },
+    {
+      "id": "t128",
+      "type": "expense",
+      "amount": 405,
+      "category": "Health",
+      "date": "2025-08-27",
+      "description": "Eczane"
+    },
+    {
+      "id": "t129",
+      "type": "income",
+      "amount": 9000,
+      "category": "Family Support",
+      "date": "2025-09-01",
+      "description": "Aile desteği"
+    },
+    {
+      "id": "t130",
+      "type": "expense",
+      "amount": 315,
+      "category": "Transportation",
+      "date": "2025-09-02",
+      "description": "Aylık ulaşım kartı"
+    },
+    {
+      "id": "t131",
+      "type": "expense",
+      "amount": 5200,
+      "category": "Housing",
+      "date": "2025-09-03",
+      "description": "Yurt ücreti"
+    },
+    {
+      "id": "t132",
+      "type": "expense",
+      "amount": 59.99,
+      "category": "Subscriptions",
+      "date": "2025-09-05",
+      "description": "Spotify"
+    },
+    {
+      "id": "t133",
+      "type": "expense",
+      "amount": 705,
+      "category": "Food",
+      "date": "2025-09-05",
+      "description": "Ev yemeği malzemeleri"
+    },
+    {
+      "id": "t134",
+      "type": "income",
+      "amount": 3000,
+      "category": "Scholarship",
+      "date": "2025-09-08",
+      "description": "Burs ödemesi"
+    },
+    {
+      "id": "t135",
+      "type": "expense",
+      "amount": 90.5,
+      "category": "Food",
+      "date": "2025-09-10",
+      "description": "Simit ve çay"
+    },
+    {
+      "id": "t136",
+      "type": "expense",
+      "amount": 450,
+      "category": "Entertainment",
+      "date": "2025-09-10",
+      "description": "Sinema bileti"
+    },
+    {
+      "id": "t137",
+      "type": "expense",
+      "amount": 229.99,
+      "category": "Subscriptions",
+      "date": "2025-09-11",
+      "description": "Netflix"
+    },
+    {
+      "id": "t138",
+      "type": "expense",
+      "amount": 355,
+      "category": "Food",
+      "date": "2025-09-13",
+      "description": "Arkadaşlarla akşam yemeği"
+    },
+    {
+      "id": "t139",
+      "type": "income",
+      "amount": 3830,
+      "category": "Part-time Job",
+      "date": "2025-09-15",
+      "description": "Kafe maaşı"
+    },
+    {
+      "id": "t140",
+      "type": "expense",
+      "amount": 95,
+      "category": "Food",
+      "date": "2025-09-17",
+      "description": "Kampüs yemekhanesi"
+    },
+    {
+      "id": "t141",
+      "type": "expense",
+      "amount": 2850,
+      "category": "Education",
+      "date": "2025-09-18",
+      "description": "Ders kitapları"
+    },
+    {
+      "id": "t142",
+      "type": "expense",
+      "amount": 400,
+      "category": "Other",
+      "date": "2025-09-20",
+      "description": "Kargo ücreti"
+    },
+    {
+      "id": "t143",
+      "type": "expense",
+      "amount": 1600,
+      "category": "Shopping",
+      "date": "2025-09-20",
+      "description": "Kırtasiye alışverişi"
+    },
+    {
+      "id": "t144",
+      "type": "expense",
+      "amount": 1000.5,
+      "category": "Food",
+      "date": "2025-09-22",
+      "description": "Haftalık market"
+    },
+    {
+      "id": "t145",
+      "type": "expense",
+      "amount": 300,
+      "category": "Health",
+      "date": "2025-09-24",
+      "description": "Diş kontrolü"
+    },
+    {
+      "id": "t146",
+      "type": "income",
+      "amount": 9000,
+      "category": "Family Support",
+      "date": "2025-10-01",
+      "description": "Aile desteği"
+    },
+    {
+      "id": "t147",
+      "type": "expense",
+      "amount": 320,
+      "category": "Transportation",
+      "date": "2025-10-02",
+      "description": "Aylık ulaşım kartı"
+    },
+    {
+      "id": "t148",
+      "type": "expense",
+      "amount": 5200,
+      "category": "Housing",
+      "date": "2025-10-03",
+      "description": "Yurt ücreti"
+    },
+    {
+      "id": "t149",
+      "type": "expense",
+      "amount": 185,
+      "category": "Food",
+      "date": "2025-10-04",
+      "description": "Kahve ve kek"
+    },
+    {
+      "id": "t150",
+      "type": "expense",
+      "amount": 59.99,
+      "category": "Subscriptions",
+      "date": "2025-10-05",
+      "description": "Spotify"
+    },
+    {
+      "id": "t151",
+      "type": "expense",
+      "amount": 285,
+      "category": "Housing",
+      "date": "2025-10-06",
+      "description": "İnternet faturası"
+    },
+    {
+      "id": "t152",
+      "type": "expense",
+      "amount": 510,
+      "category": "Shopping",
+      "date": "2025-10-07",
+      "description": "Nevresim takımı"
+    },
+    {
+      "id": "t153",
+      "type": "income",
+      "amount": 3000,
+      "category": "Scholarship",
+      "date": "2025-10-08",
+      "description": "Burs ödemesi"
+    },
+    {
+      "id": "t154",
+      "type": "income",
+      "amount": 710,
+      "category": "Other",
+      "date": "2025-10-09",
+      "description": "İkinci el kitap satışı"
+    },
+    {
+      "id": "t155",
+      "type": "expense",
+      "amount": 50,
+      "category": "Food",
+      "date": "2025-10-10",
+      "description": "Simit ve çay"
+    },
+    {
+      "id": "t156",
+      "type": "expense",
+      "amount": 229.99,
+      "category": "Subscriptions",
+      "date": "2025-10-11",
+      "description": "Netflix"
+    },
+    {
+      "id": "t157",
+      "type": "income",
+      "amount": 3520,
+      "category": "Part-time Job",
+      "date": "2025-10-15",
+      "description": "Kafe maaşı"
+    },
+    {
+      "id": "t158",
+      "type": "expense",
+      "amount": 365,
+      "category": "Other",
+      "date": "2025-10-18",
+      "description": "Kuaför"
+    },
+    {
+      "id": "t159",
+      "type": "expense",
+      "amount": 305,
+      "category": "Transportation",
+      "date": "2025-10-20",
+      "description": "Taksi"
+    },
+    {
+      "id": "t160",
+      "type": "expense",
+      "amount": 570,
+      "category": "Food",
+      "date": "2025-10-23",
+      "description": "Arkadaşlarla akşam yemeği"
+    },
+    {
+      "id": "t161",
+      "type": "expense",
+      "amount": 585,
+      "category": "Food",
+      "date": "2025-10-23",
+      "description": "Haftalık market"
+    },
+    {
+      "id": "t162",
+      "type": "expense",
+      "amount": 90.5,
+      "category": "Food",
+      "date": "2025-10-27",
+      "description": "Türk kahvesi"
+    },
+    {
+      "id": "t163",
+      "type": "expense",
+      "amount": 520,
+      "category": "Entertainment",
+      "date": "2025-10-28",
+      "description": "Konser bileti"
+    },
+    {
+      "id": "t164",
+      "type": "income",
+      "amount": 9000,
+      "category": "Family Support",
+      "date": "2025-11-01",
+      "description": "Aile desteği"
+    },
+    {
+      "id": "t165",
+      "type": "expense",
+      "amount": 315,
+      "category": "Transportation",
+      "date": "2025-11-02",
+      "description": "Aylık ulaşım kartı"
+    },
+    {
+      "id": "t166",
+      "type": "expense",
+      "amount": 5200,
+      "category": "Housing",
+      "date": "2025-11-03",
+      "description": "Yurt ücreti"
+    },
+    {
+      "id": "t167",
+      "type": "expense",
+      "amount": 175,
+      "category": "Food",
+      "date": "2025-11-04",
+      "description": "Kahve ve kek"
+    },
+    {
+      "id": "t168",
+      "type": "expense",
+      "amount": 270,
+      "category": "Other",
+      "date": "2025-11-04",
+      "description": "Doğum günü hediyesi"
+    },
+    {
+      "id": "t169",
+      "type": "expense",
+      "amount": 59.99,
+      "category": "Subscriptions",
+      "date": "2025-11-05",
+      "description": "Spotify"
+    },
+    {
+      "id": "t170",
+      "type": "expense",
+      "amount": 140,
+      "category": "Food",
+      "date": "2025-11-05",
+      "description": "Kampüs yemekhanesi"
+    },
+    {
+      "id": "t171",
+      "type": "income",
+      "amount": 3000,
+      "category": "Scholarship",
+      "date": "2025-11-08",
+      "description": "Burs ödemesi"
+    },
+    {
+      "id": "t172",
+      "type": "expense",
+      "amount": 60.5,
+      "category": "Food",
+      "date": "2025-11-09",
+      "description": "Simit ve çay"
+    },
+    {
+      "id": "t173",
+      "type": "expense",
+      "amount": 260,
+      "category": "Education",
+      "date": "2025-11-09",
+      "description": "Fotokopi ve çıktı"
+    },
+    {
+      "id": "t174",
+      "type": "expense",
+      "amount": 229.99,
+      "category": "Subscriptions",
+      "date": "2025-11-11",
+      "description": "Netflix"
+    },
+    {
+      "id": "t175",
+      "type": "income",
+      "amount": 3330,
+      "category": "Part-time Job",
+      "date": "2025-11-15",
+      "description": "Kafe maaşı"
+    },
+    {
+      "id": "t176",
+      "type": "expense",
+      "amount": 460,
+      "category": "Food",
+      "date": "2025-11-16",
+      "description": "Ev yemeği malzemeleri"
+    },
+    {
+      "id": "t177",
+      "type": "expense",
+      "amount": 985,
+      "category": "Food",
+      "date": "2025-11-17",
+      "description": "Haftalık market"
+    },
+    {
+      "id": "t178",
+      "type": "expense",
+      "amount": 355,
+      "category": "Health",
+      "date": "2025-11-22",
+      "description": "Diş kontrolü"
+    },
+    {
+      "id": "t179",
+      "type": "expense",
+      "amount": 315,
+      "category": "Entertainment",
+      "date": "2025-11-24",
+      "description": "Masa oyunu kafe"
+    },
+    {
+      "id": "t180",
+      "type": "expense",
+      "amount": 250,
+      "category": "Transportation",
+      "date": "2025-11-26",
+      "description": "Taksi"
+    },
+    {
+      "id": "t181",
+      "type": "income",
+      "amount": 9000,
+      "category": "Family Support",
+      "date": "2025-12-01",
+      "description": "Aile desteği"
+    },
+    {
+      "id": "t182",
+      "type": "expense",
+      "amount": 100,
+      "category": "Food",
+      "date": "2025-12-01",
+      "description": "Türk kahvesi"
+    },
+    {
+      "id": "t183",
+      "type": "expense",
+      "amount": 345,
+      "category": "Transportation",
+      "date": "2025-12-02",
+      "description": "Aylık ulaşım kartı"
+    },
+    {
+      "id": "t184",
+      "type": "expense",
+      "amount": 5200,
+      "category": "Housing",
+      "date": "2025-12-03",
+      "description": "Yurt ücreti"
+    },
+    {
+      "id": "t185",
+      "type": "expense",
+      "amount": 59.99,
+      "category": "Subscriptions",
+      "date": "2025-12-05",
+      "description": "Spotify"
+    },
+    {
+      "id": "t186",
+      "type": "expense",
+      "amount": 435,
+      "category": "Housing",
+      "date": "2025-12-06",
+      "description": "İnternet faturası"
+    },
+    {
+      "id": "t187",
+      "type": "income",
+      "amount": 3000,
+      "category": "Scholarship",
+      "date": "2025-12-08",
+      "description": "Burs ödemesi"
+    },
+    {
+      "id": "t188",
+      "type": "expense",
+      "amount": 229.99,
+      "category": "Subscriptions",
+      "date": "2025-12-11",
+      "description": "Netflix"
+    },
+    {
+      "id": "t189",
+      "type": "expense",
+      "amount": 465,
+      "category": "Food",
+      "date": "2025-12-12",
+      "description": "Arkadaşlarla akşam yemeği"
+    },
+    {
+      "id": "t190",
+      "type": "income",
+      "amount": 3970,
+      "category": "Part-time Job",
+      "date": "2025-12-15",
+      "description": "Kafe maaşı"
+    },
+    {
+      "id": "t191",
+      "type": "expense",
+      "amount": 450,
+      "category": "Food",
+      "date": "2025-12-21",
+      "description": "Ev yemeği malzemeleri"
+    },
+    {
+      "id": "t192",
+      "type": "expense",
+      "amount": 770,
+      "category": "Food",
+      "date": "2025-12-25",
+      "description": "Haftalık market"
+    },
+    {
+      "id": "t193",
+      "type": "expense",
+      "amount": 375,
+      "category": "Entertainment",
+      "date": "2025-12-25",
+      "description": "Bowling"
+    },
+    {
+      "id": "t194",
+      "type": "expense",
+      "amount": 175.5,
+      "category": "Food",
+      "date": "2025-12-26",
+      "description": "Kahve ve kek"
+    },
+    {
+      "id": "t195",
+      "type": "expense",
+      "amount": 305,
+      "category": "Health",
+      "date": "2025-12-26",
+      "description": "Vitamin"
+    },
+    {
+      "id": "t196",
+      "type": "expense",
+      "amount": 250,
+      "category": "Transportation",
+      "date": "2025-12-27",
+      "description": "Taksi"
+    },
+    {
+      "id": "t197",
+      "type": "expense",
+      "amount": 950,
+      "category": "Shopping",
+      "date": "2025-12-27",
+      "description": "Yılbaşı hediyeleri"
+    },
+    {
+      "id": "t198",
+      "type": "income",
+      "amount": 11250,
+      "category": "Family Support",
+      "date": "2026-01-01",
+      "description": "Aile desteği"
+    },
+    {
+      "id": "t199",
+      "type": "expense",
+      "amount": 462,
+      "category": "Transportation",
+      "date": "2026-01-02",
+      "description": "Aylık ulaşım kartı"
+    },
+    {
+      "id": "t200",
+      "type": "expense",
+      "amount": 6500,
+      "category": "Housing",
+      "date": "2026-01-03",
+      "description": "Yurt ücreti"
+    },
+    {
+      "id": "t201",
+      "type": "expense",
+      "amount": 99,
+      "category": "Subscriptions",
+      "date": "2026-01-05",
+      "description": "Spotify"
+    },
+    {
+      "id": "t202",
+      "type": "expense",
+      "amount": 190,
+      "category": "Transportation",
+      "date": "2026-01-07",
+      "description": "Taksi"
+    },
+    {
+      "id": "t203",
+      "type": "income",
+      "amount": 4000,
+      "category": "Scholarship",
+      "date": "2026-01-08",
+      "description": "Burs ödemesi"
+    },
+    {
+      "id": "t204",
+      "type": "expense",
+      "amount": 420,
+      "category": "Entertainment",
+      "date": "2026-01-09",
+      "description": "Müze girişi"
+    },
+    {
+      "id": "t205",
+      "type": "expense",
+      "amount": 289.99,
+      "category": "Subscriptions",
+      "date": "2026-01-11",
+      "description": "Netflix"
+    },
+    {
+      "id": "t206",
+      "type": "expense",
+      "amount": 919,
+      "category": "Food",
+      "date": "2026-01-14",
+      "description": "Ev yemeği malzemeleri"
+    },
+    {
+      "id": "t207",
+      "type": "expense",
+      "amount": 194,
+      "category": "Food",
+      "date": "2026-01-25",
+      "description": "Kampüs yemekhanesi"
+    },
+    {
+      "id": "t208",
+      "type": "expense",
+      "amount": 94.5,
+      "category": "Food",
+      "date": "2026-01-26",
+      "description": "Türk kahvesi"
+    },
+    {
+      "id": "t209",
+      "type": "expense",
+      "amount": 244.5,
+      "category": "Food",
+      "date": "2026-01-28",
+      "description": "Pide"
+    },
+    {
+      "id": "t210",
+      "type": "expense",
+      "amount": 1250,
+      "category": "Food",
+      "date": "2026-01-28",
+      "description": "Haftalık market"
+    },
+    {
+      "id": "t211",
+      "type": "income",
+      "amount": 11250,
+      "category": "Family Support",
+      "date": "2026-02-01",
+      "description": "Aile desteği"
+    },
+    {
+      "id": "t212",
+      "type": "expense",
+      "amount": 475,
+      "category": "Transportation",
+      "date": "2026-02-02",
+      "description": "Aylık ulaşım kartı"
+    },
+    {
+      "id": "t213",
+      "type": "expense",
+      "amount": 6500,
+      "category": "Housing",
+      "date": "2026-02-03",
+      "description": "Yurt ücreti"
+    },
+    {
+      "id": "t214",
+      "type": "expense",
+      "amount": 806,
+      "category": "Food",
+      "date": "2026-02-04",
+      "description": "Haftalık market"
+    },
+    {
+      "id": "t215",
+      "type": "expense",
+      "amount": 99,
+      "category": "Subscriptions",
+      "date": "2026-02-05",
+      "description": "Spotify"
+    },
+    {
+      "id": "t216",
+      "type": "expense",
+      "amount": 575,
+      "category": "Shopping",
+      "date": "2026-02-05",
+      "description": "Kışlık mont"
+    },
+    {
+      "id": "t217",
+      "type": "expense",
+      "amount": 510,
+      "category": "Housing",
+      "date": "2026-02-06",
+      "description": "İnternet faturası"
+    },
+    {
+      "id": "t218",
+      "type": "expense",
+      "amount": 719,
+      "category": "Food",
+      "date": "2026-02-06",
+      "description": "Ev yemeği malzemeleri"
+    },
+    {
+      "id": "t219",
+      "type": "income",
+      "amount": 4000,
+      "category": "Scholarship",
+      "date": "2026-02-08",
+      "description": "Burs ödemesi"
+    },
+    {
+      "id": "t220",
+      "type": "expense",
+      "amount": 289.99,
+      "category": "Subscriptions",
+      "date": "2026-02-11",
+      "description": "Netflix"
+    },
+    {
+      "id": "t221",
+      "type": "expense",
+      "amount": 2400,
+      "category": "Education",
+      "date": "2026-02-11",
+      "description": "Bahar dönemi kitapları"
+    },
+    {
+      "id": "t222",
+      "type": "expense",
+      "amount": 300,
+      "category": "Transportation",
+      "date": "2026-02-12",
+      "description": "Taksi"
+    },
+    {
+      "id": "t223",
+      "type": "expense",
+      "amount": 275,
+      "category": "Food",
+      "date": "2026-02-12",
+      "description": "Kahve ve kek"
+    },
+    {
+      "id": "t224",
+      "type": "expense",
+      "amount": 181,
+      "category": "Food",
+      "date": "2026-02-12",
+      "description": "Kampüs yemekhanesi"
+    },
+    {
+      "id": "t225",
+      "type": "income",
+      "amount": 3370,
+      "category": "Part-time Job",
+      "date": "2026-02-15",
+      "description": "Özel ders ücreti"
+    },
+    {
+      "id": "t226",
+      "type": "expense",
+      "amount": 256,
+      "category": "Food",
+      "date": "2026-02-16",
+      "description": "Pide"
+    },
+    {
+      "id": "t227",
+      "type": "expense",
+      "amount": 155,
+      "category": "Education",
+      "date": "2026-02-19",
+      "description": "Fotokopi ve çıktı"
+    },
+    {
+      "id": "t228",
+      "type": "expense",
+      "amount": 285,
+      "category": "Entertainment",
+      "date": "2026-02-21",
+      "description": "Bowling"
+    },
+    {
+      "id": "t229",
+      "type": "income",
+      "amount": 11250,
+      "category": "Family Support",
+      "date": "2026-03-01",
+      "description": "Aile desteği"
+    },
+    {
+      "id": "t230",
+      "type": "income",
+      "amount": 770,
+      "category": "Other",
+      "date": "2026-03-01",
+      "description": "İkinci el kitap satışı"
+    },
+    {
+      "id": "t231",
+      "type": "expense",
+      "amount": 425,
+      "category": "Transportation",
+      "date": "2026-03-02",
+      "description": "Aylık ulaşım kartı"
+    },
+    {
+      "id": "t232",
+      "type": "expense",
+      "amount": 788,
+      "category": "Food",
+      "date": "2026-03-02",
+      "description": "Ev yemeği malzemeleri"
+    },
+    {
+      "id": "t233",
+      "type": "expense",
+      "amount": 6500,
+      "category": "Housing",
+      "date": "2026-03-03",
+      "description": "Yurt ücreti"
+    },
+    {
+      "id": "t234",
+      "type": "expense",
+      "amount": 99,
+      "category": "Subscriptions",
+      "date": "2026-03-05",
+      "description": "Spotify"
+    },
+    {
+      "id": "t235",
+      "type": "expense",
+      "amount": 169,
+      "category": "Food",
+      "date": "2026-03-07",
+      "description": "Kampüs yemekhanesi"
+    },
+    {
+      "id": "t236",
+      "type": "income",
+      "amount": 4000,
+      "category": "Scholarship",
+      "date": "2026-03-08",
+      "description": "Burs ödemesi"
+    },
+    {
+      "id": "t237",
+      "type": "expense",
+      "amount": 556,
+      "category": "Food",
+      "date": "2026-03-09",
+      "description": "Arkadaşlarla akşam yemeği"
+    },
+    {
+      "id": "t238",
+      "type": "expense",
+      "amount": 1319.5,
+      "category": "Food",
+      "date": "2026-03-09",
+      "description": "Haftalık market"
+    },
+    {
+      "id": "t239",
+      "type": "expense",
+      "amount": 289.99,
+      "category": "Subscriptions",
+      "date": "2026-03-11",
+      "description": "Netflix"
+    },
+    {
+      "id": "t240",
+      "type": "income",
+      "amount": 3630,
+      "category": "Part-time Job",
+      "date": "2026-03-15",
+      "description": "Özel ders ücreti"
+    },
+    {
+      "id": "t241",
+      "type": "expense",
+      "amount": 565,
+      "category": "Entertainment",
+      "date": "2026-03-15",
+      "description": "Müze girişi"
+    },
+    {
+      "id": "t242",
+      "type": "expense",
+      "amount": 75.5,
+      "category": "Food",
+      "date": "2026-03-18",
+      "description": "Simit ve çay"
+    },
+    {
+      "id": "t243",
+      "type": "expense",
+      "amount": 1010,
+      "category": "Shopping",
+      "date": "2026-03-22",
+      "description": "Spor ayakkabı"
+    },
+    {
+      "id": "t244",
+      "type": "expense",
+      "amount": 145,
+      "category": "Transportation",
+      "date": "2026-03-25",
+      "description": "Taksi"
+    },
+    {
+      "id": "t245",
+      "type": "income",
+      "amount": 11250,
+      "category": "Family Support",
+      "date": "2026-04-01",
+      "description": "Aile desteği"
+    },
+    {
+      "id": "t246",
+      "type": "expense",
+      "amount": 475,
+      "category": "Transportation",
+      "date": "2026-04-02",
+      "description": "Aylık ulaşım kartı"
+    },
+    {
+      "id": "t247",
+      "type": "expense",
+      "amount": 6500,
+      "category": "Housing",
+      "date": "2026-04-03",
+      "description": "Yurt ücreti"
+    },
+    {
+      "id": "t248",
+      "type": "expense",
+      "amount": 99,
+      "category": "Subscriptions",
+      "date": "2026-04-05",
+      "description": "Spotify"
+    },
+    {
+      "id": "t249",
+      "type": "expense",
+      "amount": 315,
+      "category": "Housing",
+      "date": "2026-04-06",
+      "description": "İnternet faturası"
+    },
+    {
+      "id": "t250",
+      "type": "expense",
+      "amount": 1162,
+      "category": "Food",
+      "date": "2026-04-06",
+      "description": "Haftalık market"
+    },
+    {
+      "id": "t251",
+      "type": "expense",
+      "amount": 156,
+      "category": "Food",
+      "date": "2026-04-07",
+      "description": "Kampüs yemekhanesi"
+    },
+    {
+      "id": "t252",
+      "type": "income",
+      "amount": 4000,
+      "category": "Scholarship",
+      "date": "2026-04-08",
+      "description": "Burs ödemesi"
+    },
+    {
+      "id": "t253",
+      "type": "expense",
+      "amount": 319,
+      "category": "Food",
+      "date": "2026-04-08",
+      "description": "Pide"
+    },
+    {
+      "id": "t254",
+      "type": "expense",
+      "amount": 195,
+      "category": "Education",
+      "date": "2026-04-09",
+      "description": "Fotokopi ve çıktı"
+    },
+    {
+      "id": "t255",
+      "type": "expense",
+      "amount": 475,
+      "category": "Food",
+      "date": "2026-04-10",
+      "description": "Arkadaşlarla akşam yemeği"
+    },
+    {
+      "id": "t256",
+      "type": "expense",
+      "amount": 289.99,
+      "category": "Subscriptions",
+      "date": "2026-04-11",
+      "description": "Netflix"
+    },
+    {
+      "id": "t257",
+      "type": "income",
+      "amount": 3140,
+      "category": "Part-time Job",
+      "date": "2026-04-15",
+      "description": "Özel ders ücreti"
+    },
+    {
+      "id": "t258",
+      "type": "expense",
+      "amount": 240,
+      "category": "Transportation",
+      "date": "2026-04-20",
+      "description": "Taksi"
+    },
+    {
+      "id": "t259",
+      "type": "expense",
+      "amount": 138,
+      "category": "Food",
+      "date": "2026-04-24",
+      "description": "Türk kahvesi"
+    },
+    {
+      "id": "t260",
+      "type": "expense",
+      "amount": 285,
+      "category": "Entertainment",
+      "date": "2026-04-25",
+      "description": "Sinema bileti"
+    },
+    {
+      "id": "t261",
+      "type": "income",
+      "amount": 11250,
+      "category": "Family Support",
+      "date": "2026-05-01",
+      "description": "Aile desteği"
+    },
+    {
+      "id": "t262",
+      "type": "expense",
+      "amount": 394,
+      "category": "Transportation",
+      "date": "2026-05-02",
+      "description": "Aylık ulaşım kartı"
+    },
+    {
+      "id": "t263",
+      "type": "expense",
+      "amount": 6500,
+      "category": "Housing",
+      "date": "2026-05-03",
+      "description": "Yurt ücreti"
+    },
+    {
+      "id": "t264",
+      "type": "expense",
+      "amount": 99,
+      "category": "Subscriptions",
+      "date": "2026-05-05",
+      "description": "Spotify"
+    },
+    {
+      "id": "t265",
+      "type": "expense",
+      "amount": 1056,
+      "category": "Food",
+      "date": "2026-05-07",
+      "description": "Haftalık market"
+    },
+    {
+      "id": "t266",
+      "type": "expense",
+      "amount": 60,
+      "category": "Education",
+      "date": "2026-05-07",
+      "description": "Fotokopi ve çıktı"
+    },
+    {
+      "id": "t267",
+      "type": "income",
+      "amount": 4000,
+      "category": "Scholarship",
+      "date": "2026-05-08",
+      "description": "Burs ödemesi"
+    },
+    {
+      "id": "t268",
+      "type": "expense",
+      "amount": 289.99,
+      "category": "Subscriptions",
+      "date": "2026-05-11",
+      "description": "Netflix"
+    },
+    {
+      "id": "t269",
+      "type": "expense",
+      "amount": 145,
+      "category": "Transportation",
+      "date": "2026-05-11",
+      "description": "Taksi"
+    },
+    {
+      "id": "t270",
+      "type": "income",
+      "amount": 3615,
+      "category": "Part-time Job",
+      "date": "2026-05-15",
+      "description": "Özel ders ücreti"
+    },
+    {
+      "id": "t271",
+      "type": "expense",
+      "amount": 1250,
+      "category": "Entertainment",
+      "date": "2026-05-16",
+      "description": "Bahar şenliği"
+    },
+    {
+      "id": "t272",
+      "type": "expense",
+      "amount": 444.5,
+      "category": "Food",
+      "date": "2026-05-17",
+      "description": "Arkadaşlarla akşam yemeği"
+    },
+    {
+      "id": "t273",
+      "type": "expense",
+      "amount": 319,
+      "category": "Food",
+      "date": "2026-05-21",
+      "description": "Pide"
+    },
+    {
+      "id": "t274",
+      "type": "expense",
+      "amount": 281.5,
+      "category": "Food",
+      "date": "2026-05-24",
+      "description": "Kahve ve kek"
+    },
+    {
+      "id": "t275",
+      "type": "expense",
+      "amount": 75.5,
+      "category": "Food",
+      "date": "2026-05-26",
+      "description": "Simit ve çay"
+    },
+    {
+      "id": "t276",
+      "type": "expense",
+      "amount": 515,
+      "category": "Entertainment",
+      "date": "2026-05-27",
+      "description": "Konser bileti"
+    },
+    {
+      "id": "t277",
+      "type": "income",
+      "amount": 11250,
+      "category": "Family Support",
+      "date": "2026-06-01",
+      "description": "Aile desteği"
+    },
+    {
+      "id": "t278",
+      "type": "expense",
+      "amount": 431,
+      "category": "Transportation",
+      "date": "2026-06-02",
+      "description": "Aylık ulaşım kartı"
+    },
+    {
+      "id": "t279",
+      "type": "expense",
+      "amount": 6500,
+      "category": "Housing",
+      "date": "2026-06-03",
+      "description": "Yurt ücreti"
+    },
+    {
+      "id": "t280",
+      "type": "expense",
+      "amount": 99,
+      "category": "Subscriptions",
+      "date": "2026-06-05",
+      "description": "Spotify"
+    },
+    {
+      "id": "t281",
+      "type": "expense",
+      "amount": 485,
+      "category": "Housing",
+      "date": "2026-06-06",
+      "description": "İnternet faturası"
+    },
+    {
+      "id": "t282",
+      "type": "expense",
+      "amount": 235,
+      "category": "Education",
+      "date": "2026-06-06",
+      "description": "Fotokopi ve çıktı"
+    },
+    {
+      "id": "t283",
+      "type": "income",
+      "amount": 4000,
+      "category": "Scholarship",
+      "date": "2026-06-08",
+      "description": "Burs ödemesi"
+    },
+    {
+      "id": "t284",
+      "type": "expense",
+      "amount": 289.99,
+      "category": "Subscriptions",
+      "date": "2026-06-11",
+      "description": "Netflix"
+    },
+    {
+      "id": "t285",
+      "type": "expense",
+      "amount": 788,
+      "category": "Food",
+      "date": "2026-06-11",
+      "description": "Haftalık market"
+    },
+    {
+      "id": "t286",
+      "type": "expense",
+      "amount": 100,
+      "category": "Food",
+      "date": "2026-06-12",
+      "description": "Türk kahvesi"
+    },
+    {
+      "id": "t287",
+      "type": "expense",
+      "amount": 738,
+      "category": "Food",
+      "date": "2026-06-14",
+      "description": "Arkadaşlarla akşam yemeği"
+    },
+    {
+      "id": "t288",
+      "type": "expense",
+      "amount": 319,
+      "category": "Food",
+      "date": "2026-06-16",
+      "description": "Pide"
+    },
+    {
+      "id": "t289",
+      "type": "expense",
+      "amount": 450,
+      "category": "Entertainment",
+      "date": "2026-06-18",
+      "description": "Bowling"
+    },
+    {
+      "id": "t290",
+      "type": "expense",
+      "amount": 135,
+      "category": "Health",
+      "date": "2026-06-19",
+      "description": "Vitamin"
+    },
+    {
+      "id": "t291",
+      "type": "expense",
+      "amount": 94,
+      "category": "Food",
+      "date": "2026-06-21",
+      "description": "Simit ve çay"
+    },
+    {
+      "id": "t292",
+      "type": "income",
+      "amount": 11250,
+      "category": "Family Support",
+      "date": "2026-07-01",
+      "description": "Aile desteği"
+    },
+    {
+      "id": "t293",
+      "type": "expense",
+      "amount": 438,
+      "category": "Transportation",
+      "date": "2026-07-02",
+      "description": "Aylık ulaşım kartı"
+    },
+    {
+      "id": "t294",
+      "type": "expense",
+      "amount": 185,
+      "category": "Health",
+      "date": "2026-07-02",
+      "description": "Diş kontrolü"
+    },
+    {
+      "id": "t295",
+      "type": "expense",
+      "amount": 6500,
+      "category": "Housing",
+      "date": "2026-07-03",
+      "description": "Yurt ücreti"
+    },
+    {
+      "id": "t296",
+      "type": "expense",
+      "amount": 131,
+      "category": "Food",
+      "date": "2026-07-04",
+      "description": "Kampüs yemekhanesi"
+    },
+    {
+      "id": "t297",
+      "type": "expense",
+      "amount": 99,
+      "category": "Subscriptions",
+      "date": "2026-07-05",
+      "description": "Spotify"
+    },
+    {
+      "id": "t298",
+      "type": "expense",
+      "amount": 88,
+      "category": "Food",
+      "date": "2026-07-09",
+      "description": "Simit ve çay"
+    },
+    {
+      "id": "t299",
+      "type": "expense",
+      "amount": 315,
+      "category": "Entertainment",
+      "date": "2026-07-09",
+      "description": "Müze girişi"
+    },
+    {
+      "id": "t300",
+      "type": "expense",
+      "amount": 1900,
+      "category": "Transportation",
+      "date": "2026-07-09",
+      "description": "Uçak bileti"
+    },
+    {
+      "id": "t301",
+      "type": "expense",
+      "amount": 5200,
+      "category": "Entertainment",
+      "date": "2026-07-10",
+      "description": "Yaz tatili konaklama"
+    },
+    {
+      "id": "t302",
+      "type": "expense",
+      "amount": 289.99,
+      "category": "Subscriptions",
+      "date": "2026-07-11",
+      "description": "Netflix"
+    },
+    {
+      "id": "t303",
+      "type": "expense",
+      "amount": 385,
+      "category": "Shopping",
+      "date": "2026-07-14",
+      "description": "Tişört"
+    },
+    {
+      "id": "t304",
+      "type": "income",
+      "amount": 6660,
+      "category": "Part-time Job",
+      "date": "2026-07-15",
+      "description": "Özel ders ücreti"
+    },
+    {
+      "id": "t305",
+      "type": "expense",
+      "amount": 119,
+      "category": "Food",
+      "date": "2026-07-15",
+      "description": "Türk kahvesi"
+    },
+    {
+      "id": "t306",
+      "type": "expense",
+      "amount": 962,
+      "category": "Food",
+      "date": "2026-07-18",
+      "description": "Haftalık market"
+    },
+    {
+      "id": "t307",
+      "type": "expense",
+      "amount": 694,
+      "category": "Food",
+      "date": "2026-07-20",
+      "description": "Ev yemeği malzemeleri"
+    },
+    {
+      "id": "t308",
+      "type": "income",
+      "amount": 11250,
+      "category": "Family Support",
+      "date": "2026-08-01",
+      "description": "Aile desteği"
+    },
+    {
+      "id": "t309",
+      "type": "expense",
+      "amount": 438,
+      "category": "Transportation",
+      "date": "2026-08-02",
+      "description": "Aylık ulaşım kartı"
+    },
+    {
+      "id": "t310",
+      "type": "expense",
+      "amount": 260,
+      "category": "Transportation",
+      "date": "2026-08-02",
+      "description": "Taksi"
+    },
+    {
+      "id": "t311",
+      "type": "expense",
+      "amount": 6500,
+      "category": "Housing",
+      "date": "2026-08-03",
+      "description": "Yurt ücreti"
+    },
+    {
+      "id": "t312",
+      "type": "expense",
+      "amount": 99,
+      "category": "Subscriptions",
+      "date": "2026-08-05",
+      "description": "Spotify"
+    },
+    {
+      "id": "t313",
+      "type": "expense",
+      "amount": 305,
+      "category": "Housing",
+      "date": "2026-08-06",
+      "description": "İnternet faturası"
+    },
+    {
+      "id": "t314",
+      "type": "income",
+      "amount": 480,
+      "category": "Other",
+      "date": "2026-08-09",
+      "description": "İkinci el kitap satışı"
+    },
+    {
+      "id": "t315",
+      "type": "expense",
+      "amount": 106,
+      "category": "Food",
+      "date": "2026-08-10",
+      "description": "Türk kahvesi"
+    },
+    {
+      "id": "t316",
+      "type": "expense",
+      "amount": 289.99,
+      "category": "Subscriptions",
+      "date": "2026-08-11",
+      "description": "Netflix"
+    },
+    {
+      "id": "t317",
+      "type": "expense",
+      "amount": 288.5,
+      "category": "Food",
+      "date": "2026-08-13",
+      "description": "Kahve ve kek"
+    },
+    {
+      "id": "t318",
+      "type": "income",
+      "amount": 6190,
+      "category": "Part-time Job",
+      "date": "2026-08-15",
+      "description": "Özel ders ücreti"
+    },
+    {
+      "id": "t319",
+      "type": "expense",
+      "amount": 100,
+      "category": "Other",
+      "date": "2026-08-15",
+      "description": "Doğum günü hediyesi"
+    },
+    {
+      "id": "t320",
+      "type": "expense",
+      "amount": 694.5,
+      "category": "Food",
+      "date": "2026-08-18",
+      "description": "Arkadaşlarla akşam yemeği"
+    },
+    {
+      "id": "t321",
+      "type": "expense",
+      "amount": 231,
+      "category": "Food",
+      "date": "2026-08-20",
+      "description": "Pide"
+    },
+    {
+      "id": "t322",
+      "type": "expense",
+      "amount": 138,
+      "category": "Food",
+      "date": "2026-08-22",
+      "description": "Kampüs yemekhanesi"
+    },
+    {
+      "id": "t323",
+      "type": "expense",
+      "amount": 480,
+      "category": "Entertainment",
+      "date": "2026-08-22",
+      "description": "Sinema bileti"
+    },
+    {
+      "id": "t324",
+      "type": "expense",
+      "amount": 990,
+      "category": "Shopping",
+      "date": "2026-08-22",
+      "description": "Tişört"
+    },
+    {
+      "id": "t325",
+      "type": "expense",
+      "amount": 300,
+      "category": "Health",
+      "date": "2026-08-28",
+      "description": "Eczane"
+    },
+    {
+      "id": "t326",
+      "type": "income",
+      "amount": 11250,
+      "category": "Family Support",
+      "date": "2026-09-01",
+      "description": "Aile desteği"
+    },
+    {
+      "id": "t327",
+      "type": "expense",
+      "amount": 419,
+      "category": "Transportation",
+      "date": "2026-09-02",
+      "description": "Aylık ulaşım kartı"
+    },
+    {
+      "id": "t328",
+      "type": "expense",
+      "amount": 6500,
+      "category": "Housing",
+      "date": "2026-09-03",
+      "description": "Yurt ücreti"
+    },
+    {
+      "id": "t329",
+      "type": "expense",
+      "amount": 99,
+      "category": "Subscriptions",
+      "date": "2026-09-05",
+      "description": "Spotify"
+    },
+    {
+      "id": "t330",
+      "type": "expense",
+      "amount": 725,
+      "category": "Food",
+      "date": "2026-09-05",
+      "description": "Haftalık market"
+    },
+    {
+      "id": "t331",
+      "type": "expense",
+      "amount": 345,
+      "category": "Other",
+      "date": "2026-09-05",
+      "description": "Doğum günü hediyesi"
+    },
+    {
+      "id": "t332",
+      "type": "income",
+      "amount": 4000,
+      "category": "Scholarship",
+      "date": "2026-09-08",
+      "description": "Burs ödemesi"
+    },
+    {
+      "id": "t333",
+      "type": "expense",
+      "amount": 180,
+      "category": "Education",
+      "date": "2026-09-09",
+      "description": "Fotokopi ve çıktı"
+    },
+    {
+      "id": "t334",
+      "type": "expense",
+      "amount": 289.99,
+      "category": "Subscriptions",
+      "date": "2026-09-11",
+      "description": "Netflix"
+    },
+    {
+      "id": "t335",
+      "type": "expense",
+      "amount": 740,
+      "category": "Shopping",
+      "date": "2026-09-12",
+      "description": "Spor ayakkabı"
+    },
+    {
+      "id": "t336",
+      "type": "expense",
+      "amount": 9800,
+      "category": "Shopping",
+      "date": "2026-09-12",
+      "description": "Yeni tablet"
+    },
+    {
+      "id": "t337",
+      "type": "expense",
+      "amount": 794.5,
+      "category": "Food",
+      "date": "2026-09-14",
+      "description": "Arkadaşlarla akşam yemeği"
+    },
+    {
+      "id": "t338",
+      "type": "income",
+      "amount": 3455,
+      "category": "Part-time Job",
+      "date": "2026-09-15",
+      "description": "Özel ders ücreti"
+    },
+    {
+      "id": "t339",
+      "type": "expense",
+      "amount": 94,
+      "category": "Food",
+      "date": "2026-09-16",
+      "description": "Türk kahvesi"
+    },
+    {
+      "id": "t340",
+      "type": "expense",
+      "amount": 325,
+      "category": "Entertainment",
+      "date": "2026-09-17",
+      "description": "Bowling"
+    },
+    {
+      "id": "t341",
+      "type": "expense",
+      "amount": 3100,
+      "category": "Education",
+      "date": "2026-09-17",
+      "description": "Ders kitapları"
+    },
+    {
+      "id": "t342",
+      "type": "expense",
+      "amount": 190,
+      "category": "Transportation",
+      "date": "2026-09-22",
+      "description": "Taksi"
+    },
+    {
+      "id": "t343",
+      "type": "expense",
+      "amount": 131,
+      "category": "Food",
+      "date": "2026-09-23",
+      "description": "Kampüs yemekhanesi"
+    },
+    {
+      "id": "t344",
+      "type": "expense",
+      "amount": 112,
+      "category": "Food",
+      "date": "2026-09-27",
+      "description": "Simit ve çay"
+    },
+    {
+      "id": "t345",
+      "type": "income",
+      "amount": 11250,
+      "category": "Family Support",
+      "date": "2026-10-01",
+      "description": "Aile desteği"
+    },
+    {
+      "id": "t346",
+      "type": "expense",
+      "amount": 400,
+      "category": "Transportation",
+      "date": "2026-10-02",
+      "description": "Aylık ulaşım kartı"
+    },
+    {
+      "id": "t347",
+      "type": "expense",
+      "amount": 138,
+      "category": "Food",
+      "date": "2026-10-02",
+      "description": "Türk kahvesi"
+    },
+    {
+      "id": "t348",
+      "type": "expense",
+      "amount": 255,
+      "category": "Other",
+      "date": "2026-10-02",
+      "description": "Kargo ücreti"
+    },
+    {
+      "id": "t349",
+      "type": "expense",
+      "amount": 6500,
+      "category": "Housing",
+      "date": "2026-10-03",
+      "description": "Yurt ücreti"
+    },
+    {
+      "id": "t350",
+      "type": "expense",
+      "amount": 99,
+      "category": "Subscriptions",
+      "date": "2026-10-05",
+      "description": "Spotify"
+    },
+    {
+      "id": "t351",
+      "type": "expense",
+      "amount": 700,
+      "category": "Food",
+      "date": "2026-10-05",
+      "description": "Ev yemeği malzemeleri"
+    },
+    {
+      "id": "t352",
+      "type": "expense",
+      "amount": 350,
+      "category": "Housing",
+      "date": "2026-10-06",
+      "description": "İnternet faturası"
+    },
+    {
+      "id": "t353",
+      "type": "income",
+      "amount": 4000,
+      "category": "Scholarship",
+      "date": "2026-10-08",
+      "description": "Burs ödemesi"
+    },
+    {
+      "id": "t354",
+      "type": "expense",
+      "amount": 289.99,
+      "category": "Subscriptions",
+      "date": "2026-10-11",
+      "description": "Netflix"
+    },
+    {
+      "id": "t355",
+      "type": "expense",
+      "amount": 238,
+      "category": "Food",
+      "date": "2026-10-12",
+      "description": "Pide"
+    },
+    {
+      "id": "t356",
+      "type": "income",
+      "amount": 3235,
+      "category": "Part-time Job",
+      "date": "2026-10-15",
+      "description": "Özel ders ücreti"
+    },
+    {
+      "id": "t357",
+      "type": "expense",
+      "amount": 575,
+      "category": "Entertainment",
+      "date": "2026-10-16",
+      "description": "Bowling"
+    },
+    {
+      "id": "t358",
+      "type": "expense",
+      "amount": 144,
+      "category": "Food",
+      "date": "2026-10-26",
+      "description": "Kampüs yemekhanesi"
+    },
+    {
+      "id": "t359",
+      "type": "expense",
+      "amount": 81.5,
+      "category": "Food",
+      "date": "2026-10-28",
+      "description": "Simit ve çay"
+    },
+    {
+      "id": "t360",
+      "type": "income",
+      "amount": 11250,
+      "category": "Family Support",
+      "date": "2026-11-01",
+      "description": "Aile desteği"
+    },
+    {
+      "id": "t361",
+      "type": "expense",
+      "amount": 419,
+      "category": "Transportation",
+      "date": "2026-11-02",
+      "description": "Aylık ulaşım kartı"
+    },
+    {
+      "id": "t362",
+      "type": "expense",
+      "amount": 6500,
+      "category": "Housing",
+      "date": "2026-11-03",
+      "description": "Yurt ücreti"
+    },
+    {
+      "id": "t363",
+      "type": "expense",
+      "amount": 99,
+      "category": "Subscriptions",
+      "date": "2026-11-05",
+      "description": "Spotify"
+    },
+    {
+      "id": "t364",
+      "type": "expense",
+      "amount": 188,
+      "category": "Food",
+      "date": "2026-11-05",
+      "description": "Kahve ve kek"
+    },
+    {
+      "id": "t365",
+      "type": "expense",
+      "amount": 405,
+      "category": "Entertainment",
+      "date": "2026-11-05",
+      "description": "Müze girişi"
+    },
+    {
+      "id": "t366",
+      "type": "expense",
+      "amount": 1281.5,
+      "category": "Food",
+      "date": "2026-11-06",
+      "description": "Haftalık market"
+    },
+    {
+      "id": "t367",
+      "type": "income",
+      "amount": 4000,
+      "category": "Scholarship",
+      "date": "2026-11-08",
+      "description": "Burs ödemesi"
+    },
+    {
+      "id": "t368",
+      "type": "expense",
+      "amount": 289.99,
+      "category": "Subscriptions",
+      "date": "2026-11-11",
+      "description": "Netflix"
+    },
+    {
+      "id": "t369",
+      "type": "expense",
+      "amount": 125,
+      "category": "Food",
+      "date": "2026-11-12",
+      "description": "Türk kahvesi"
+    },
+    {
+      "id": "t370",
+      "type": "income",
+      "amount": 3360,
+      "category": "Part-time Job",
+      "date": "2026-11-15",
+      "description": "Özel ders ücreti"
+    },
+    {
+      "id": "t371",
+      "type": "expense",
+      "amount": 538,
+      "category": "Food",
+      "date": "2026-11-18",
+      "description": "Arkadaşlarla akşam yemeği"
+    },
+    {
+      "id": "t372",
+      "type": "expense",
+      "amount": 810,
+      "category": "Shopping",
+      "date": "2026-11-19",
+      "description": "Kışlık mont"
+    },
+    {
+      "id": "t373",
+      "type": "expense",
+      "amount": 1750,
+      "category": "Health",
+      "date": "2026-11-19",
+      "description": "Diş dolgusu"
+    },
+    {
+      "id": "t374",
+      "type": "expense",
+      "amount": 81,
+      "category": "Food",
+      "date": "2026-11-24",
+      "description": "Simit ve çay"
+    },
+    {
+      "id": "t375",
+      "type": "expense",
+      "amount": 210,
+      "category": "Education",
+      "date": "2026-11-24",
+      "description": "Fotokopi ve çıktı"
+    },
+    {
+      "id": "t376",
+      "type": "income",
+      "amount": 11250,
+      "category": "Family Support",
+      "date": "2026-12-01",
+      "description": "Aile desteği"
+    },
+    {
+      "id": "t377",
+      "type": "expense",
+      "amount": 469,
+      "category": "Transportation",
+      "date": "2026-12-02",
+      "description": "Aylık ulaşım kartı"
+    },
+    {
+      "id": "t378",
+      "type": "expense",
+      "amount": 245,
+      "category": "Education",
+      "date": "2026-12-02",
+      "description": "Fotokopi ve çıktı"
+    },
+    {
+      "id": "t379",
+      "type": "expense",
+      "amount": 6500,
+      "category": "Housing",
+      "date": "2026-12-03",
+      "description": "Yurt ücreti"
+    },
+    {
+      "id": "t380",
+      "type": "expense",
+      "amount": 719,
+      "category": "Food",
+      "date": "2026-12-03",
+      "description": "Ev yemeği malzemeleri"
+    },
+    {
+      "id": "t381",
+      "type": "expense",
+      "amount": 81.5,
+      "category": "Food",
+      "date": "2026-12-04",
+      "description": "Simit ve çay"
+    },
+    {
+      "id": "t382",
+      "type": "expense",
+      "amount": 99,
+      "category": "Subscriptions",
+      "date": "2026-12-05",
+      "description": "Spotify"
+    },
+    {
+      "id": "t383",
+      "type": "expense",
+      "amount": 370,
+      "category": "Housing",
+      "date": "2026-12-06",
+      "description": "İnternet faturası"
+    },
+    {
+      "id": "t384",
+      "type": "income",
+      "amount": 4000,
+      "category": "Scholarship",
+      "date": "2026-12-08",
+      "description": "Burs ödemesi"
+    },
+    {
+      "id": "t385",
+      "type": "expense",
+      "amount": 275,
+      "category": "Entertainment",
+      "date": "2026-12-08",
+      "description": "Bowling"
+    },
+    {
+      "id": "t386",
+      "type": "expense",
+      "amount": 289.99,
+      "category": "Subscriptions",
+      "date": "2026-12-11",
+      "description": "Netflix"
+    },
+    {
+      "id": "t387",
+      "type": "expense",
+      "amount": 300.5,
+      "category": "Food",
+      "date": "2026-12-12",
+      "description": "Pide"
+    },
+    {
+      "id": "t388",
+      "type": "expense",
+      "amount": 210,
+      "category": "Transportation",
+      "date": "2026-12-13",
+      "description": "Taksi"
+    },
+    {
+      "id": "t389",
+      "type": "income",
+      "amount": 3835,
+      "category": "Part-time Job",
+      "date": "2026-12-15",
+      "description": "Özel ders ücreti"
+    },
+    {
+      "id": "t390",
+      "type": "expense",
+      "amount": 725,
+      "category": "Food",
+      "date": "2026-12-16",
+      "description": "Arkadaşlarla akşam yemeği"
+    },
+    {
+      "id": "t391",
+      "type": "expense",
+      "amount": 175,
+      "category": "Food",
+      "date": "2026-12-21",
+      "description": "Kampüs yemekhanesi"
+    },
+    {
+      "id": "t392",
+      "type": "expense",
+      "amount": 275,
+      "category": "Other",
+      "date": "2026-12-24",
+      "description": "Kargo ücreti"
+    }
+  ],
+  "budgets": {
+    "2025-01": 12000,
+    "2025-02": 12000,
+    "2025-03": 12000,
+    "2025-04": 12000,
+    "2025-05": 12000,
+    "2025-06": 12000,
+    "2025-07": 12000,
+    "2025-09": 12000,
+    "2025-10": 12000,
+    "2025-11": 12000,
+    "2025-12": 12000,
+    "2026-01": 14000,
+    "2026-02": 14000,
+    "2026-03": 14000,
+    "2026-04": 14000,
+    "2026-05": 14000,
+    "2026-06": 14000,
+    "2026-07": 14000,
+    "2026-08": 14000,
+    "2026-09": 14000,
+    "2026-10": 14000,
+    "2026-11": 14000,
+    "2026-12": 14000
+  }
+}
